@@ -1,0 +1,35 @@
+@font-face { font-family: Saira; src: url(../fonts/Saira.ttf); font-weight: 100 900; font-display: swap }
+* { box-sizing: border-box; margin: 0 } [hidden] { display: none !important }
+body { background: var(--bg); color: var(--text); font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; overflow-x: clip }
+h1, h2, .button, .steps li::before { font-family: Saira, sans-serif; line-height: 1.12; text-wrap: balance }
+a { color: var(--link) } :focus-visible { outline: 3px solid var(--link); outline-offset: 3px } img { display: block; max-width: 100%; height: auto }
+main, footer, .hero .in, .switches { width: min(1120px, 100% - 40px); margin-inline: auto }
+h2 { font-size: clamp(24px, 3.4vw, 34px); font-weight: 650 } h2 + p { margin-top: 10px } main p { color: var(--mid); max-width: 44em } main b { color: var(--text) }
+section { padding-top: 88px }
+.button { display: inline-block; background: var(--accent); color: var(--on); text-decoration: none; font-weight: 650; font-size: 17px; padding: 14px 30px; border-radius: 99px; transition: transform .2s cubic-bezier(.3, 1.8, .5, 1), background .2s } .button:hover { background: var(--press); transform: translateY(-3px) } .button:active { transform: scale(.97) }
+.quiet { background: var(--quiet); color: var(--text); margin-left: 6px } .quiet:hover { background: var(--quieter) }
+
+/* The black hole, with systems going round it. Everything in it is placed by its share of the picture */
+.hero { position: relative; overflow: hidden; min-height: min(760px, 100vh) } .hero .in { position: relative; padding: 118px 0 90px } .hero .in > * { max-width: 540px } .hero .in > .wordmark { width: 300px }
+.space { position: absolute; top: -60px; left: max(calc(50% - 640px), calc(100% - 1500px)); width: 1500px; aspect-ratio: 16 / 10 } .space > * { position: absolute; inset: 0; width: 100%; height: 100% }
+.space .art { -webkit-mask: linear-gradient(90deg, #0000 12%, #000 36%), linear-gradient(#000 60%, #0000 86%); mask: linear-gradient(90deg, #0000 12%, #000 36%), linear-gradient(#000 60%, #0000 86%); -webkit-mask-composite: source-in; mask-composite: intersect }
+.tile { position: absolute; left: 0; top: 0; width: 56px; height: 56px; margin: -28px; padding: 8px; border-radius: 16px; background: var(--card); border: 1px solid var(--edge); opacity: 0; will-change: transform }
+.switches { position: relative; z-index: 6; display: flex; justify-content: flex-end; align-items: center; gap: 10px; height: 0; top: 40px } .switches > a { color: var(--text); font-weight: 600; text-decoration: none; margin-right: 8px } .switches > a:hover { color: var(--link) }
+.by { display: flex; align-items: center; gap: 8px; color: var(--dim); font-size: 14px; line-height: 1; margin: 14px 0 34px } h1 { font-size: clamp(30px, 4.2vw, 44px); font-weight: 680 } .lead { color: var(--soft); font-size: 17.5px; margin: 18px 0 28px } .small { color: var(--dim); font-size: 14px; margin-top: 18px }
+
+.strip { display: flex; overflow: hidden; border-block: 1px solid var(--faint); -webkit-mask: linear-gradient(90deg, #0000, #000 12% 88%, #0000); mask: linear-gradient(90deg, #0000, #000 12% 88%, #0000) } .strip ul { display: flex; flex: none; list-style: none; padding: 0; animation: along 90s linear infinite } .strip:hover ul { animation-play-state: paused }
+.strip li { display: flex; align-items: center; gap: 10px; padding: 15px 22px; white-space: nowrap; color: var(--mid); font-weight: 500 } .strip .sign { width: 30px; height: 30px } @keyframes along { to { transform: translateX(-100%) } }
+
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 32px 34px } .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 22px } .pair .card { padding-bottom: 0; overflow: hidden; display: flex; flex-direction: column } .pair h2 { font-size: 25px } .pair .card p { margin-bottom: 28px }
+.pair img { margin: auto 0 0; width: calc(100% + 34px); max-width: none; height: 270px; object-fit: cover; object-position: left top; border: 1px solid var(--line); border-width: 1px 0 0 1px; border-radius: 14px 0 0; transition: transform .35s cubic-bezier(.2, .9, .3, 1) } .pair .card:hover img { transform: translateY(-8px) } .pair .card { --after: 8px } .pair img { margin-bottom: -8px; height: 278px }
+.steps { list-style: none; counter-reset: n; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 34px; margin: 26px 0 28px } .steps li { counter-increment: n } .steps li::before { content: counter(n); display: block; font-size: 58px; font-weight: 700; color: var(--accent); line-height: 1; margin-bottom: 10px }
+.cost { margin-top: 88px } footer { padding: 56px 0 48px; color: var(--dim); font-size: 15px; display: flex; gap: 14px 28px; flex-wrap: wrap; align-items: center } footer .wordmark { margin-right: auto }
+
+@media (max-width: 900px) { .pair { grid-template-columns: 1fr } }
+@media (max-width: 720px) {
+    .hero { min-height: 0 } .hero .in { padding: 96px 0 330px } .hero .in > .wordmark { width: 230px } .space { width: 860px; top: auto; bottom: -135px; left: calc(50% - 630px) } .space .art { -webkit-mask: linear-gradient(#0000 6%, #000 24%, #000 62%, #0000 82%); mask: linear-gradient(#0000 6%, #000 24%, #000 62%, #0000 82%) } .tile { width: 42px; height: 42px; margin: -21px; padding: 5px; border-radius: 12px }
+    section { padding-top: 64px } .cost { margin-top: 64px } .card { padding: 24px 22px } .pair img { width: calc(100% + 22px); height: 220px } .steps { grid-template-columns: 1fr; gap: 20px } .steps li { display: flex; gap: 16px } .steps li::before { font-size: 42px; min-width: 30px } .button { padding: 13px 24px } footer .wordmark { margin-right: calc(100% - 100px) }
+}
+@media (max-width: 420px) { .quiet { margin-left: 0; margin-top: 10px } }
+@media (prefers-reduced-motion: reduce) { *, ::before, ::after { transition: none !important; animation: none !important } .strip { overflow: auto } }
+.lost { position: absolute; z-index: 3; transform: translate(-50%, -50%); width: 170px; text-align: center; font: 600 17px/1.35 Saira, sans-serif; color: var(--strong); pointer-events: none; animation: lost 5.2s both } @keyframes lost { 0%, 100% { opacity: 0 } 0% { transform: translate(-50%, -50%) scale(.5) } 14%, 84% { opacity: 1; transform: translate(-50%, -50%) } }
