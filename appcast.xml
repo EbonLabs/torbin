@@ -1,9 +1,38 @@
-<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+<?xml version="1.0" standalone="yes"?>
+<!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+-->
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>Torbin</title>
         <sparkle:bundleIdentifier>com.ebonlabs.torbin</sparkle:bundleIdentifier>
+        <item>
+            <title>0.2</title>
+            <pubDate>Mon, 28 Dec 2026 15:38:52 +0000</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>0.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Bug fixes, mostly for putting things back.
+
+* Putting things back works on USB sticks and other drives, even if they were unplugged for a while
+* Undo leaves alone anything you've moved somewhere else since
+* Full Disk Access has clearer steps with pictures, which stay up while you follow them, and its button opens the right page
+
+There are plenty of smaller fixes too, such as Torbin saying so when you stop something halfway.
+
+**If you have an earlier version,** you don't need to download anything. Torbin gets this version ready and asks you to restart. To get it straight away, go to Settings, then About, and choose Check for updates.
+
+**To install it for the first time,** you need a Mac with macOS 14 or later, on Apple silicon or Intel.
+
+1. Open **Torbin.dmg** and drag Torbin into Applications.
+2. Open Torbin. It isn't notarised yet, so macOS blocks it the first time. Choose **Done**.
+3. Go to System Settings, Privacy & Security, scroll down and choose **Open Anyway**.
+
+**Please report** anything that goes wrong [here](https://github.com/EbonLabs/torbin/issues).
+]]></description>
+            <enclosure url="https://github.com/EbonLabs/torbin/releases/download/v0.2-beta/Torbin.dmg" length="9947582" type="application/octet-stream" sparkle:edSignature="4xc18P6/rK+e9+dRf17X8rMApm73JXCAlFD7MvrpNUWRb70jOgfhIziPPrZPvqvt50Dw50NkYC2N+P8B/5aaAw=="/>
+        </item>
         <item>
             <title>0.1</title>
             <pubDate>Mon, 28 Dec 2026 15:13:30 +0000</pubDate>
@@ -19,10 +48,11 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 
 Torbin never ticks anything for you and never empties the Trash. What it moves can be put back.
 ]]></description>
-            <enclosure url="https://github.com/EbonLabs/torbin/releases/download/v0.1-beta/Torbin.dmg" length="9903808" type="application/octet-stream" sparkle:edSignature="nwxt1wa1xKdHIsrfh1pwqQUMgB9Py/eLdt1+v2N8lg5YGQfeVp1+UflM+Dve39Gvvs97bFNXb603ljWm5Z7IBg=="></enclosure>
+            <enclosure url="https://github.com/EbonLabs/torbin/releases/download/v0.1-beta/Torbin.dmg" length="9903808" type="application/octet-stream" sparkle:edSignature="nwxt1wa1xKdHIsrfh1pwqQUMgB9Py/eLdt1+v2N8lg5YGQfeVp1+UflM+Dve39Gvvs97bFNXb603ljWm5Z7IBg=="/>
         </item>
     </channel>
-</rss><!-- sparkle-signatures:
-edSignature: e3TnmnW/RYbWfdOiJfNrjXs/hZGy1+tbC+G3JQSxRmeW5D0m0kA9PlhJA5TLK8I7iZpeh6hh5iiSsLHnjApqCw==
-length: 1532
+</rss>
+<!-- sparkle-signatures:
+edSignature: spP6iuVQDj5V2zapV8coRv6ipYdYfdJgwtRd5Jh3aK+ZD8OrDqQRQU2oS4TvUUxW4OGRy7GSiwj4mMdmDxnhCg==
+length: 3324
 -->
