@@ -7,6 +7,33 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Torbin</title>
         <sparkle:bundleIdentifier>com.ebonlabs.torbin</sparkle:bundleIdentifier>
         <item>
+            <title>0.3</title>
+            <pubDate>Mon, 28 Dec 2026 16:46:01 +0000</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>0.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Torbin can uninstall apps now.
+
+* Uninstall an app along with its caches and settings, and put it all back if you change your mind
+* Its own data stays unless you say so, and anything another app shares stays too
+* The Full Disk Access steps now match what newer versions of macOS show
+
+Uninstall is on the new Apps page, next to Leftovers. You can sort by size, or by what you haven't opened for longest. Apps from the App Store need your password or fingerprint, and Finder asks for that, not Torbin. The first time, macOS also asks if Torbin may use Finder.
+
+**If you have an earlier version,** you don't need to download anything. Torbin gets this version ready and asks you to restart. To get it straight away, go to Settings, then About, and choose Check for updates.
+
+**To install it for the first time,** you need a Mac with macOS 14 or later, on Apple silicon or Intel.
+
+1. Open **Torbin.dmg** and drag Torbin into Applications.
+2. Open Torbin. It isn't notarised yet, so macOS blocks it the first time. Choose **Done**.
+3. Go to System Settings, Privacy & Security, scroll down and choose **Open Anyway**.
+
+**Please report** anything that goes wrong [here](https://github.com/EbonLabs/torbin/issues).
+]]></description>
+            <enclosure url="https://github.com/EbonLabs/torbin/releases/download/v0.3-beta/Torbin.dmg" length="10163932" type="application/octet-stream" sparkle:edSignature="bbt7Cn+CV0qVsgQVzRKZq+wpeczCKydKQgAD1gIL3ZAXLp8QSpT5vV3wmwcfKe6NK1MQNnhH0JzHzH73f3mMAQ=="/>
+        </item>
+        <item>
             <title>0.2</title>
             <pubDate>Mon, 28 Dec 2026 15:38:52 +0000</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -53,6 +80,6 @@ Torbin never ticks anything for you and never empties the Trash. What it moves c
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: spP6iuVQDj5V2zapV8coRv6ipYdYfdJgwtRd5Jh3aK+ZD8OrDqQRQU2oS4TvUUxW4OGRy7GSiwj4mMdmDxnhCg==
-length: 3324
+edSignature: QNnW0GHQTI33g58+RrOyOeSu1aARfex2fum8NhnSTexOqE+goiwkX3PG85VZJQxOLGLSr7LUrZw32zY3RMJpAQ==
+length: 5256
 -->
