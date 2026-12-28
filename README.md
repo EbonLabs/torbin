@@ -80,9 +80,9 @@ After that Torbin keeps itself up to date. It's a beta, so have a backup of anyt
 
 Got a USB drive too? [Nightboot](https://ebonlabs.github.io/nightboot/) puts pretty much every operating system you might need on one USB drive, and it's out now in beta.
 
-### ☕ Fancy buying me a coffee?
+### ☕ What it costs
 
-If Torbin found you some space, you can chip in on Ko-fi. It's completely optional, and it helps me keep building these.
+Torbin is free while in beta. After that, the plan is a trial that doesn't lock you out when it ends. It will ask you now and then to buy a licence, and carry on working if you don't. If you'd like to chip in before then, you can do it on Ko-fi. It's completely optional.
 
 [![Support Ebon Labs on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/G3N62D7ZDZ)
 
