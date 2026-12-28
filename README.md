@@ -8,7 +8,7 @@ Torbin is an honest cleaner for your Mac. It shows you where your space went, he
 
 It's from [Ebon Labs](https://ebonlabs.github.io/), and it's part of the same family as [Nightboot](https://github.com/EbonLabs/nightboot) and [Kerric](https://github.com/EbonLabs/kerric).
 
-<picture><source media="(prefers-color-scheme: light)" srcset="images/home-light.jpg"><img src="images/home.jpg" width="100%" alt="Torbin's first page. It asks where all your space went, with a black hole showing how much is free, and Leftovers, What's big and Tidy going round it"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="images/home-light.jpg"><img src="images/home.jpg" width="100%" alt="Torbin's first page. It asks where all your space went, with a black hole showing how much is free, and What's big, Apps and Tidy going round it"></picture>
 
 ### 🧰 What it does
 
@@ -32,10 +32,19 @@ It's from [Ebon Labs](https://ebonlabs.github.io/), and it's part of the same fa
 <p>What deleted apps left behind. If Torbin isn't sure about something, it says so.</p>
 </td>
 <td width="50%" valign="top">
+<picture><source media="(prefers-color-scheme: light)" srcset="images/apps-light.jpg"><img src="images/apps.jpg" width="100%" alt="Torbin's list of apps, with one opened up to show its caches, its settings and its own data"></picture>
+<h4>🗑️ Uninstall an app</h4>
+<p>Its caches and settings go too. Its own data only goes if you say so, and anything another app shares stays.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <h4>↩️ Change your mind</h4>
 <p>Things go to the Trash, never straight out. History remembers, so you can put them back until you empty it.</p>
 <h4>🔒 Keep it to yourself</h4>
 <p>Torbin only goes online for its own updates. It collects nothing.</p>
+</td>
+<td width="50%" valign="top">
 <h4>🎨 Make it yours</h4>
 <p>Six colours, light or dark, and your free space up by the clock. You can turn that off.</p>
 </td>
@@ -44,10 +53,9 @@ It's from [Ebon Labs](https://ebonlabs.github.io/), and it's part of the same fa
 
 ### 🔭 Planned for the future
 
-These come once the first beta has settled in. Plans can change, but this is where it's heading.
+These are still to come. Plans can change, but this is where it's heading.
 
 - **Find duplicates.** The same file, saved more than once. It always leaves you one.
-- **Uninstall an app,** plus whatever it keeps elsewhere, if you tick it.
 - **Things that come back.** Big files your Mac makes again when it needs them, such as what Xcode leaves about.
 - **A map of your disk.** Everything in one picture. The bigger the box, the more space it takes.
 
