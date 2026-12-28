@@ -8,28 +8,28 @@ Torbin is an honest cleaner for your Mac. It shows you where your space went, he
 
 It's from [Ebon Labs](https://ebonlabs.github.io/), and it's part of the same family as [Nightboot](https://github.com/EbonLabs/nightboot) and [Kerric](https://github.com/EbonLabs/kerric).
 
-<picture><source media="(prefers-color-scheme: light)" srcset="images/home-light.jpg"><img src="images/home.jpg" width="100%" alt="Torbin's first page, showing what is using the disk, with buttons to see what's big, tidy a folder or find leftovers"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="images/home-light.jpg"><img src="images/home.jpg" width="100%" alt="Torbin's first page. It asks where all your space went, with a black hole showing how much is free, and Leftovers, What's big and Tidy going round it"></picture>
 
 ### 🧰 In the first beta
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<picture><source media="(prefers-color-scheme: light)" srcset="images/big-light.jpg"><img src="images/big.jpg" width="100%" alt="Torbin listing the biggest folders, with one of them ticked"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="images/big-light.jpg"><img src="images/big.jpg" width="100%" alt="Torbin's biggest folders going round a black hole, with the same folders listed beside them"></picture>
 <h4>📊 See what's big</h4>
 <p>Your biggest folders and files, biggest first. Then you decide what goes.</p>
 </td>
 <td width="50%" valign="top">
-<picture><source media="(prefers-color-scheme: light)" srcset="images/tidy-light.jpg"><img src="images/tidy.jpg" width="100%" alt="Torbin showing its plan for tidying a Downloads folder"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="images/tidy-light.jpg"><img src="images/tidy.jpg" width="100%" alt="Torbin's plan for tidying a Downloads folder, with the new folders going round a black hole"></picture>
 <h4>🧹 Tidy a folder</h4>
-<p>Screenshots, documents, pictures and the rest, each in a folder of their own. You see the plan first.</p>
+<p>Screenshots, documents, pictures and the rest, each in a folder of their own. You see the plan first, and when it gets messy again you can add to the last one.</p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<picture><source media="(prefers-color-scheme: light)" srcset="images/leftovers-light.jpg"><img src="images/leftovers.jpg" width="100%" alt="Torbin listing what three deleted apps left behind"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="images/leftovers-light.jpg"><img src="images/leftovers.jpg" width="100%" alt="Torbin showing what deleted apps left behind, and a separate list of things it isn't sure about"></picture>
 <h4>📦 Find leftovers</h4>
-<p>What deleted apps left behind, and why Torbin thinks it's theirs.</p>
+<p>What deleted apps left behind. If Torbin isn't sure about something, it says so.</p>
 </td>
 <td width="50%" valign="top">
 <h4>↩️ Change your mind</h4>
@@ -37,7 +37,7 @@ It's from [Ebon Labs](https://ebonlabs.github.io/), and it's part of the same fa
 <h4>🔒 Keep it to yourself</h4>
 <p>Torbin only goes online for its own updates. It collects nothing.</p>
 <h4>🎨 Make it yours</h4>
-<p>Six colours, light or dark, with the menu along the top or down the side.</p>
+<p>Six colours, light or dark, and your free space up by the clock. You can turn that off.</p>
 </td>
 </tr>
 </table>
@@ -50,7 +50,6 @@ These come after the first beta, once it's settled in. Plans can change, but thi
 - **Uninstall an app,** plus whatever it keeps elsewhere, if you tick it.
 - **Things that come back.** Big files your Mac makes again when it needs them, such as what Xcode leaves about.
 - **A map of your disk.** Everything in one picture. The bigger the box, the more space it takes.
-- **A menu bar icon** with your free space. It's off unless you want it, and it won't nag.
 
 ### 🙅 What it won't do
 
@@ -63,7 +62,7 @@ These come after the first beta, once it's settled in. Plans can change, but thi
 
 ### 👀 Can I have it?
 
-Not yet, it's still on the drawing board. When it's ready it'll turn up here, for Macs with macOS 14 or later. To hear about it, choose **Watch** at the top of this page, then **Custom** and **Releases**.
+Not yet, but the first beta is nearly ready. When it is, it'll turn up here, for Macs with macOS 14 or later. To hear about it, choose **Watch** at the top of this page, then **Custom** and **Releases**.
 
 Need something today? [Nightboot](https://ebonlabs.github.io/nightboot/) puts pretty much every operating system you might need on one USB drive, and it's out now in beta.
 
