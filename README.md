@@ -93,3 +93,5 @@ Torbin is free while in beta. After that, the plan is a trial that doesn't lock 
 It sounds like somebody who fixes starships. That's about as far as I got.
 
 </details>
+
+[Licence and terms](LICENSE.md)
