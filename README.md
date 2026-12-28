@@ -1,4 +1,4 @@
-<p align="center"><a href="https://ebonlabs.github.io/torbin/"><img src="images/card.png" width="100%" alt="Torbin by Ebon Labs, coming soon. Where did all your space go?"></a></p>
+<p align="center"><a href="https://ebonlabs.github.io/torbin/"><img src="images/card.png" width="100%" alt="Torbin by Ebon Labs, out now in beta. Where did all your space go?"></a></p>
 
 <p align="center"><a href="https://ebonlabs.github.io/torbin/"><b>Have a play with a pretend one</b></a>, right in your browser. It can't see your real files, so go wild.</p>
 
@@ -10,7 +10,7 @@ It's from [Ebon Labs](https://ebonlabs.github.io/), and it's part of the same fa
 
 <picture><source media="(prefers-color-scheme: light)" srcset="images/home-light.jpg"><img src="images/home.jpg" width="100%" alt="Torbin's first page. It asks where all your space went, with a black hole showing how much is free, and Leftovers, What's big and Tidy going round it"></picture>
 
-### 🧰 In the first beta
+### 🧰 What it does
 
 <table>
 <tr>
@@ -44,7 +44,7 @@ It's from [Ebon Labs](https://ebonlabs.github.io/), and it's part of the same fa
 
 ### 🔭 Planned for the future
 
-These come after the first beta, once it's settled in. Plans can change, but this is where it's heading.
+These come once the first beta has settled in. Plans can change, but this is where it's heading.
 
 - **Find duplicates.** The same file, saved more than once. It always leaves you one.
 - **Uninstall an app,** plus whatever it keeps elsewhere, if you tick it.
@@ -62,13 +62,19 @@ These come after the first beta, once it's settled in. Plans can change, but thi
 
 ### 👀 Can I have it?
 
-Not yet, but the first beta is nearly ready. When it is, it'll turn up here, for Macs with macOS 14 or later. To hear about it, choose **Watch** at the top of this page, then **Custom** and **Releases**.
+Yes! **[Download Torbin for Mac](https://github.com/EbonLabs/torbin/releases/latest/download/Torbin.dmg)**. It's free while in beta, and it needs macOS 14 or later, on Apple silicon or Intel.
 
-Need something today? [Nightboot](https://ebonlabs.github.io/nightboot/) puts pretty much every operating system you might need on one USB drive, and it's out now in beta.
+1. Open **Torbin.dmg** and drag Torbin into Applications.
+2. Open Torbin. It isn't notarised yet, so macOS blocks it the first time. Choose **Done**.
+3. Go to System Settings, Privacy & Security, scroll down and choose **Open Anyway**.
+
+After that Torbin keeps itself up to date. It's a beta, so have a backup of anything you'd hate to lose. If something breaks or looks odd, [let me know](https://github.com/EbonLabs/torbin/issues).
+
+Got a USB drive too? [Nightboot](https://ebonlabs.github.io/nightboot/) puts pretty much every operating system you might need on one USB drive, and it's out now in beta.
 
 ### ☕ Fancy buying me a coffee?
 
-Torbin isn't out yet, so there's no rush. But if you'd like to help it along, you can chip in on Ko-fi. It's completely optional.
+If Torbin found you some space, you can chip in on Ko-fi. It's completely optional, and it helps me keep building these.
 
 [![Support Ebon Labs on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/G3N62D7ZDZ)
 
