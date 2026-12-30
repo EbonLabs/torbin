@@ -15,9 +15,9 @@ It's from [Ebon Labs](https://ebonlabs.github.io/), and it's part of the same fa
 <table>
 <tr>
 <td width="50%" valign="top">
-<picture><source media="(prefers-color-scheme: light)" srcset="images/big-light.jpg"><img src="images/big.jpg" width="100%" alt="Torbin's biggest folders going round a black hole, each with moons for the biggest things inside, and the same folders listed beside them"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="images/big-light.jpg"><img src="images/big.jpg" width="100%" alt="Torbin showing a home folder as a bar split up by size, with a card for each folder underneath"></picture>
 <h4>📊 See what's big</h4>
-<p>Your biggest folders, going round a black hole. Their moons are the biggest things inside, so you can see what's filling them up.</p>
+<p>Pick a folder, another disk or a cloud drive, and see what's filling it up. Or skip the folders and go straight to the biggest files.</p>
 </td>
 <td width="50%" valign="top">
 <picture><source media="(prefers-color-scheme: light)" srcset="images/rest-light.jpg"><img src="images/rest.jpg" width="100%" alt="Torbin showing what the whole disk is used for, with your files, apps, the Library, macOS and what it isn't sure about going round a black hole"></picture>
@@ -27,7 +27,7 @@ It's from [Ebon Labs](https://ebonlabs.github.io/), and it's part of the same fa
 </tr>
 <tr>
 <td width="50%" valign="top">
-<picture><source media="(prefers-color-scheme: light)" srcset="images/forgotten-light.jpg"><img src="images/forgotten.jpg" width="100%" alt="Torbin's list of big files that haven't been opened in a year, biggest first"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="images/forgotten-light.jpg"><img src="images/forgotten.jpg" width="100%" alt="Torbin showing big files that haven't been opened in a year, as a bar of what sort they are and a card for each one"></picture>
 <h4>🕸️ Spot what you've forgotten</h4>
 <p>Big files you haven't opened in a year, or two, or three. You decide if they've had their time.</p>
 </td>
@@ -63,8 +63,20 @@ It's from [Ebon Labs](https://ebonlabs.github.io/), and it's part of the same fa
 </tr>
 <tr>
 <td width="50%" valign="top">
+<picture><source media="(prefers-color-scheme: light)" srcset="images/starts-light.jpg"><img src="images/starts.jpg" width="100%" alt="Torbin showing what starts by itself, with what gone apps left at the top and a tile for each app underneath"></picture>
+<h4>⏰ See what starts by itself</h4>
+<p>What runs without you opening it. If its app has gone, you can clear it out. For the rest, Torbin takes you to the right place in System Settings.</p>
+</td>
+<td width="50%" valign="top">
+<picture><source media="(prefers-color-scheme: light)" srcset="images/cloud-light.jpg"><img src="images/cloud.jpg" width="100%" alt="Torbin looking in iCloud Drive, with two things ticked and a button to keep them in iCloud only"></picture>
+<h4>☁️ Keep it in the cloud only</h4>
+<p>Files that are safe in iCloud, Proton Drive or another cloud drive can come off your Mac. They download again when you open them.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <h4>↩️ Change your mind</h4>
-<p>Things go to the Trash, never straight out. History remembers, so you can put them back until you empty it.</p>
+<p>Things go to the Trash, never straight out. History keeps track, day by day, so you can put them back until you empty it.</p>
 <h4>🔒 Keep it to yourself</h4>
 <p>Torbin only goes online for its own updates. It collects nothing.</p>
 </td>
@@ -79,7 +91,7 @@ It's from [Ebon Labs](https://ebonlabs.github.io/), and it's part of the same fa
 
 ### 🔭 What's next
 
-Next, Torbin will show you what opens by itself when you log in, and which files can live in iCloud only. After that, it'll find photos that are nearly the same. Something missing? [Tell me](https://github.com/EbonLabs/torbin/issues).
+Next, Torbin will find photos that are nearly the same, so you can keep the best one. Something missing? [Tell me](https://github.com/EbonLabs/torbin/issues).
 
 ### 🙅 What it won't do
 
