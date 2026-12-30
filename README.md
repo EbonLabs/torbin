@@ -15,9 +15,9 @@ It's from [Ebon Labs](https://ebonlabs.github.io/), and it's part of the same fa
 <table>
 <tr>
 <td width="50%" valign="top">
-<picture><source media="(prefers-color-scheme: light)" srcset="images/big-light.jpg"><img src="images/big.jpg" width="100%" alt="Torbin's biggest folders going round a black hole, with the same folders listed beside them"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="images/big-light.jpg"><img src="images/big.jpg" width="100%" alt="Torbin's biggest folders going round a black hole, each with moons for the biggest things inside, and the same folders listed beside them"></picture>
 <h4>📊 See what's big</h4>
-<p>Your biggest folders and files, biggest first. Then you decide what goes.</p>
+<p>Your biggest folders, going round a black hole. Their moons are the biggest things inside, so you can see what's filling them up.</p>
 </td>
 <td width="50%" valign="top">
 <picture><source media="(prefers-color-scheme: light)" srcset="images/duplicates-light.jpg"><img src="images/duplicates.jpg" width="100%" alt="Torbin's list of files with copies, with one opened up to show where its copies are and which one stays"></picture>
@@ -63,11 +63,9 @@ It's from [Ebon Labs](https://ebonlabs.github.io/), and it's part of the same fa
 </tr>
 </table>
 
-### 🔭 Planned for the future
+### 🔭 What's next
 
-Still to come. Plans can change, but this is where it's heading.
-
-- **A map of your disk.** Everything in one picture. The bigger the box, the more space it takes.
+Everything I'd planned for Torbin is in now, so next comes fixing and polishing. Something missing? [Tell me](https://github.com/EbonLabs/torbin/issues).
 
 ### 🙅 What it won't do
 
