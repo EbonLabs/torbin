@@ -7,6 +7,35 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Torbin</title>
         <sparkle:bundleIdentifier>com.ebonlabs.torbin</sparkle:bundleIdentifier>
         <item>
+            <title>0.7</title>
+            <pubDate>Wed, 30 Dec 2026 14:59:53 +0000</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>0.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Torbin can tell you where the rest of your disk went, and it remembers what it found last time.
+
+* Click the free space on Home to see what your whole disk is used for, macOS and all. If Torbin can't tell what something is, it says so
+* Files, in What's big, can show just the ones you haven't opened in a year, 2 years or 3
+* Pages open straight away with what they found last time, then check what's changed. You only wait the first time you look, and once after each update
+* What's big keeps itself up to date while you have it open
+* What Torbin remembers is locked and stays on your Mac. You can turn it off in Settings
+
+Fixed: "Last opened" could really be the day a file was changed. Now it only says when a file was opened if macOS made a note of it.
+
+**If you have an earlier version,** you don't need to download anything. Torbin gets this version ready and asks you to restart. To get it straight away, go to Settings, then About, and choose Check for updates.
+
+**To install it for the first time,** you need a Mac with macOS 14 or later, on Apple silicon or Intel.
+
+1. Open **Torbin.dmg** and drag Torbin into Applications.
+2. Open Torbin. It isn't notarised yet, so macOS blocks it the first time. Choose **Done**.
+3. Go to System Settings, Privacy & Security, scroll down and choose **Open Anyway**.
+
+**Please report** anything that goes wrong [here](https://github.com/EbonLabs/torbin/issues).
+]]></description>
+            <enclosure url="https://github.com/EbonLabs/torbin/releases/download/v0.7-beta/Torbin.dmg" length="10995368" type="application/octet-stream" sparkle:edSignature="wrzXZj0McJnUADGcby9dYaHQC/3bSBuVc+cMX06HvBdG8NECDNIz+DlsbgWFE4vMaIuv7rUXccQDaUA+MLzGDw=="/>
+        </item>
+        <item>
             <title>0.6</title>
             <pubDate>Wed, 30 Dec 2026 12:56:32 +0000</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -62,36 +91,9 @@ The menu bar window has History in it now, and Leftovers scrolls properly when y
 ]]></description>
             <enclosure url="https://github.com/EbonLabs/torbin/releases/download/v0.5-beta/Torbin.dmg" length="10455647" type="application/octet-stream" sparkle:edSignature="sYPgZL6b2kQBM6hNeYzsaRRDIe9X8ryGIBVsLoZlCAdD15InxukgfeWf3GLJ4Iapu5Mn8DgGLf0Ez6lTGZSNCQ=="/>
         </item>
-        <item>
-            <title>0.4</title>
-            <pubDate>Wed, 30 Dec 2026 10:10:33 +0000</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>4</sparkle:version>
-            <sparkle:shortVersionString>0.4</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[Torbin can find duplicates now.
-
-* See files you have more than one of, and how much space the extra copies take
-* One copy always stays, and Torbin checks it's still there before binning the others
-* Files only count as the same if everything inside them matches, whatever they're called
-
-Duplicates has its own page, and it's in the menu bar window too. Files under 1 MB are skipped, and so are your Library, apps, photo and music libraries, and code projects. Copies that share their space are listed separately, as binning those frees up almost nothing.
-
-**If you have an earlier version,** you don't need to download anything. Torbin gets this version ready and asks you to restart. To get it straight away, go to Settings, then About, and choose Check for updates.
-
-**To install it for the first time,** you need a Mac with macOS 14 or later, on Apple silicon or Intel.
-
-1. Open **Torbin.dmg** and drag Torbin into Applications.
-2. Open Torbin. It isn't notarised yet, so macOS blocks it the first time. Choose **Done**.
-3. Go to System Settings, Privacy & Security, scroll down and choose **Open Anyway**.
-
-**Please report** anything that goes wrong [here](https://github.com/EbonLabs/torbin/issues).
-]]></description>
-            <enclosure url="https://github.com/EbonLabs/torbin/releases/download/v0.4-beta/Torbin.dmg" length="10353134" type="application/octet-stream" sparkle:edSignature="p+Wb5NMSVOK2nktoTpkNCfM9+u9pJovMt8+N6xW31JQsEmEk4+z8roypzTtoSJhy5aSRrjG4iOkq+ft5tNQqDA=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: 5YcJy4HQXGKouzNhvFjcRey8AvKd0jByWkXVDf+c6qu1qK0wQEIaZWFCEIj2I0yTuNrLNOtK7Qw/FLkMedvwDA==
-length: 6310
+edSignature: 5LAL86Jar3YJrpAfpJNJ1qGC3tcYMeh+ZN/PaVFSMBUVrgqx8bWNcrl7odYRhOc2yPkQyIDAfXn0ZGd64VNhBQ==
+length: 6512
 -->
