@@ -7,6 +7,34 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Torbin</title>
         <sparkle:bundleIdentifier>com.ebonlabs.torbin</sparkle:bundleIdentifier>
         <item>
+            <title>0.9</title>
+            <pubDate>Wed, 30 Dec 2026 17:49:31 +0000</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>0.9</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Torbin can find photos that are nearly the same, so you can keep the best one.
+
+* Similar photos, in Duplicates, puts photos that look alike side by side. That's ones taken moments apart, and ones that were made smaller or saved again
+* Nothing is ticked for you, and one of each always stays
+* Open any photo up for a closer look, and use the arrow keys to go between them
+* It can look in your Photos library too. That's off unless you turn it on in Settings, and macOS asks you as well
+* Photos you delete from the library go to Recently Deleted in Photos, not the Trash. Photos keeps them for about 30 days, and only Photos can put them back
+* It all happens on your Mac. Your photos never leave it
+
+**If you have an earlier version,** you don't need to download anything. Torbin gets this version ready and asks you to restart. To get it straight away, go to Settings, then About, and choose Check for updates.
+
+**To install it for the first time,** you need a Mac with macOS 14 or later, on Apple silicon or Intel.
+
+1. Open **Torbin.dmg** and drag Torbin into Applications.
+2. Open Torbin. It isn't notarised yet, so macOS blocks it the first time. Choose **Done**.
+3. Go to System Settings, Privacy & Security, scroll down and choose **Open Anyway**.
+
+**Please report** anything that goes wrong [here](https://github.com/EbonLabs/torbin/issues).
+]]></description>
+            <enclosure url="https://github.com/EbonLabs/torbin/releases/download/v0.9-beta/Torbin.dmg" length="11822183" type="application/octet-stream" sparkle:edSignature="2wlPD6OFDqTSH5cqXGYSkWLhQ44vp3B3KBRY7dpseIMFC6xeh1rCPr+Y5hETHJQ/BIofeA1A9qfIFPLKxDlmAQ=="/>
+        </item>
+        <item>
             <title>0.8</title>
             <pubDate>Wed, 30 Dec 2026 16:43:09 +0000</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -64,36 +92,9 @@ Fixed: "Last opened" could really be the day a file was changed. Now it only say
 ]]></description>
             <enclosure url="https://github.com/EbonLabs/torbin/releases/download/v0.7-beta/Torbin.dmg" length="10995368" type="application/octet-stream" sparkle:edSignature="wrzXZj0McJnUADGcby9dYaHQC/3bSBuVc+cMX06HvBdG8NECDNIz+DlsbgWFE4vMaIuv7rUXccQDaUA+MLzGDw=="/>
         </item>
-        <item>
-            <title>0.6</title>
-            <pubDate>Wed, 30 Dec 2026 12:56:32 +0000</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>6</sparkle:version>
-            <sparkle:shortVersionString>0.6</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[What's big shows you more, and Torbin is easier to get around.
-
-* Folders in What's big have moons now, which are the biggest things inside them. Point at one to see its name, or click it to open or tick it
-* The buttons at the bottom are in groups, with icons that are easier to recognise. Point at one to see its name
-* If you want to give Torbin full access, a small bar stays above System Settings and shows you each step. Then it opens Torbin again for you
-
-Full access is still up to you, and Torbin works without it.
-
-**If you have an earlier version,** you don't need to download anything. Torbin gets this version ready and asks you to restart. To get it straight away, go to Settings, then About, and choose Check for updates.
-
-**To install it for the first time,** you need a Mac with macOS 14 or later, on Apple silicon or Intel.
-
-1. Open **Torbin.dmg** and drag Torbin into Applications.
-2. Open Torbin. It isn't notarised yet, so macOS blocks it the first time. Choose **Done**.
-3. Go to System Settings, Privacy & Security, scroll down and choose **Open Anyway**.
-
-**Please report** anything that goes wrong [here](https://github.com/EbonLabs/torbin/issues).
-]]></description>
-            <enclosure url="https://github.com/EbonLabs/torbin/releases/download/v0.6-beta/Torbin.dmg" length="10542297" type="application/octet-stream" sparkle:edSignature="Pn5uk6zMtoQg0/ixBKIwGRo5FKhVJrmAzwaqjc+NX8z8qmvy3MFP60uRd1lyMunUEjw1SFNFYk3DnQHfpRu9Bw=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: rdsYQmUblb801DUxxSDf0fwYHCJLgQq/YJ1Rts9f7qHzfXf3qFyejqbxb2LVyYs7pxoPf/bk9XWyl9UJpOL8AA==
-length: 6855
+edSignature: sq1z1qs5o0/dnZZ19onuJqIBcsEi4hI/y1lCkmyWHY1aMusadJHGtiZtISe5voluVaQ7ZXhVliH1mkDct2b7BA==
+length: 7034
 -->
