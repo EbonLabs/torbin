@@ -39,48 +39,51 @@ It's from [Ebon Labs](https://ebonlabs.github.io/), and it's part of the same fa
 </tr>
 <tr>
 <td width="50%" valign="top">
+<picture><source media="(prefers-color-scheme: light)" srcset="images/similar-light.jpg"><img src="images/similar.jpg" width="100%" alt="Torbin showing photos that look alike side by side, four of a cat and five of a sunset, with all but one of the sunsets ticked"></picture>
+<h4>📸 Pick the best photo</h4>
+<p>Five of the same sunset? Torbin puts photos that look alike side by side, and you keep the best. It leaves your Photos library alone unless you turn that on, and anything you delete from there goes to Recently Deleted in Photos.</p>
+</td>
+<td width="50%" valign="top">
 <picture><source media="(prefers-color-scheme: light)" srcset="images/regrows-light.jpg"><img src="images/regrows.jpg" width="100%" alt="Torbin's list of big files the Mac will make again, with one opened up to say what happens if it goes"></picture>
 <h4>🌱 Clear what regrows</h4>
 <p>Big files your Mac makes again when it needs them, such as what Xcode leaves about. Each one says what happens if it goes.</p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <picture><source media="(prefers-color-scheme: light)" srcset="images/tidy-light.jpg"><img src="images/tidy.jpg" width="100%" alt="Torbin's plan for tidying a Downloads folder, with the new folders going round a black hole"></picture>
 <h4>🧹 Tidy a folder</h4>
 <p>Screenshots, documents, pictures and the rest, each in a folder of their own. You see the plan first, and when it gets messy again you can add to the last one.</p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <picture><source media="(prefers-color-scheme: light)" srcset="images/leftovers-light.jpg"><img src="images/leftovers.jpg" width="100%" alt="Torbin showing what deleted apps left behind, and a separate list of things it isn't sure about"></picture>
 <h4>📦 Find leftovers</h4>
 <p>What deleted apps left behind. If Torbin isn't sure about something, it says so.</p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <picture><source media="(prefers-color-scheme: light)" srcset="images/apps-light.jpg"><img src="images/apps.jpg" width="100%" alt="Torbin's list of apps, with one opened up to show its caches, its settings and its own data"></picture>
 <h4>🗑️ Uninstall an app</h4>
 <p>Its caches and settings go too. Its own data only goes if you say so, and anything another app shares stays.</p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <picture><source media="(prefers-color-scheme: light)" srcset="images/starts-light.jpg"><img src="images/starts.jpg" width="100%" alt="Torbin showing what starts by itself, with what gone apps left at the top and a tile for each app underneath"></picture>
 <h4>⏰ See what starts by itself</h4>
 <p>What runs without you opening it. If its app has gone, you can clear it out. For the rest, Torbin takes you to the right place in System Settings.</p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <picture><source media="(prefers-color-scheme: light)" srcset="images/cloud-light.jpg"><img src="images/cloud.jpg" width="100%" alt="Torbin looking in iCloud Drive, with two things ticked and a button to keep them in iCloud only"></picture>
 <h4>☁️ Keep it in the cloud only</h4>
 <p>Files that are safe in iCloud, Proton Drive or another cloud drive can come off your Mac. They download again when you open them.</p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <h4>↩️ Change your mind</h4>
 <p>Things go to the Trash, never straight out. History keeps track, day by day, so you can put them back until you empty it.</p>
 <h4>🔒 Keep it to yourself</h4>
 <p>Torbin only goes online for its own updates. It collects nothing.</p>
-</td>
-<td width="50%" valign="top">
 <h4>⏱️ Pick up where you left off</h4>
 <p>Torbin remembers what it found and only checks what's changed. The list is locked, and stays on your Mac.</p>
 <h4>🎨 Make it yours</h4>
@@ -91,7 +94,7 @@ It's from [Ebon Labs](https://ebonlabs.github.io/), and it's part of the same fa
 
 ### 🔭 What's next
 
-Next, Torbin will find photos that are nearly the same, so you can keep the best one. Something missing? [Tell me](https://github.com/EbonLabs/torbin/issues).
+That's my list done for now, so next up is fixing whatever turns up. Something missing? [Tell me](https://github.com/EbonLabs/torbin/issues).
 
 ### 🙅 What it won't do
 
