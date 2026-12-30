@@ -7,6 +7,33 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Torbin</title>
         <sparkle:bundleIdentifier>com.ebonlabs.torbin</sparkle:bundleIdentifier>
         <item>
+            <title>0.6</title>
+            <pubDate>Wed, 30 Dec 2026 12:56:32 +0000</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>0.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[What's big shows you more, and Torbin is easier to get around.
+
+* Folders in What's big have moons now, which are the biggest things inside them. Point at one to see its name, or click it to open or tick it
+* The buttons at the bottom are in groups, with icons that are easier to recognise. Point at one to see its name
+* If you want to give Torbin full access, a small bar stays above System Settings and shows you each step. Then it opens Torbin again for you
+
+Full access is still up to you, and Torbin works without it.
+
+**If you have an earlier version,** you don't need to download anything. Torbin gets this version ready and asks you to restart. To get it straight away, go to Settings, then About, and choose Check for updates.
+
+**To install it for the first time,** you need a Mac with macOS 14 or later, on Apple silicon or Intel.
+
+1. Open **Torbin.dmg** and drag Torbin into Applications.
+2. Open Torbin. It isn't notarised yet, so macOS blocks it the first time. Choose **Done**.
+3. Go to System Settings, Privacy & Security, scroll down and choose **Open Anyway**.
+
+**Please report** anything that goes wrong [here](https://github.com/EbonLabs/torbin/issues).
+]]></description>
+            <enclosure url="https://github.com/EbonLabs/torbin/releases/download/v0.6-beta/Torbin.dmg" length="10542297" type="application/octet-stream" sparkle:edSignature="Pn5uk6zMtoQg0/ixBKIwGRo5FKhVJrmAzwaqjc+NX8z8qmvy3MFP60uRd1lyMunUEjw1SFNFYk3DnQHfpRu9Bw=="/>
+        </item>
+        <item>
             <title>0.5</title>
             <pubDate>Wed, 30 Dec 2026 11:18:47 +0000</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -62,36 +89,9 @@ Duplicates has its own page, and it's in the menu bar window too. Files under 1 
 ]]></description>
             <enclosure url="https://github.com/EbonLabs/torbin/releases/download/v0.4-beta/Torbin.dmg" length="10353134" type="application/octet-stream" sparkle:edSignature="p+Wb5NMSVOK2nktoTpkNCfM9+u9pJovMt8+N6xW31JQsEmEk4+z8roypzTtoSJhy5aSRrjG4iOkq+ft5tNQqDA=="/>
         </item>
-        <item>
-            <title>0.3</title>
-            <pubDate>Mon, 28 Dec 2026 16:46:01 +0000</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>3</sparkle:version>
-            <sparkle:shortVersionString>0.3</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[Torbin can uninstall apps now.
-
-* Uninstall an app along with its caches and settings, and put it all back if you change your mind
-* Its own data stays unless you say so, and anything another app shares stays too
-* The Full Disk Access steps now match what newer versions of macOS show
-
-Uninstall is on the new Apps page, next to Leftovers. You can sort by size, or by what you haven't opened for longest. Apps from the App Store need your password or fingerprint, and Finder asks for that, not Torbin. The first time, macOS also asks if Torbin may use Finder.
-
-**If you have an earlier version,** you don't need to download anything. Torbin gets this version ready and asks you to restart. To get it straight away, go to Settings, then About, and choose Check for updates.
-
-**To install it for the first time,** you need a Mac with macOS 14 or later, on Apple silicon or Intel.
-
-1. Open **Torbin.dmg** and drag Torbin into Applications.
-2. Open Torbin. It isn't notarised yet, so macOS blocks it the first time. Choose **Done**.
-3. Go to System Settings, Privacy & Security, scroll down and choose **Open Anyway**.
-
-**Please report** anything that goes wrong [here](https://github.com/EbonLabs/torbin/issues).
-]]></description>
-            <enclosure url="https://github.com/EbonLabs/torbin/releases/download/v0.3-beta/Torbin.dmg" length="10163932" type="application/octet-stream" sparkle:edSignature="bbt7Cn+CV0qVsgQVzRKZq+wpeczCKydKQgAD1gIL3ZAXLp8QSpT5vV3wmwcfKe6NK1MQNnhH0JzHzH73f3mMAQ=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: RtPloho06FihMg7DhlAfTZKWT85KOiuz7TNAs7UQRx642qE6CHboGR2wrG7ONSSNufnEAz9xx6+6xHiU88VGBA==
-length: 6347
+edSignature: 5YcJy4HQXGKouzNhvFjcRey8AvKd0jByWkXVDf+c6qu1qK0wQEIaZWFCEIj2I0yTuNrLNOtK7Qw/FLkMedvwDA==
+length: 6310
 -->
