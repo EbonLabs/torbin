@@ -7,6 +7,35 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Torbin</title>
         <sparkle:bundleIdentifier>com.ebonlabs.torbin</sparkle:bundleIdentifier>
         <item>
+            <title>0.8</title>
+            <pubDate>Wed, 30 Dec 2026 16:43:09 +0000</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>0.8</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Torbin can show you what starts by itself, and take files off your Mac when they're safe in the cloud.
+
+* Starts up, in Apps, shows what runs without you opening it. If its app has gone, you can clear it out. For the rest, Torbin takes you to the right place in System Settings
+* Files that are safe in iCloud Drive or Proton Drive can be kept there only. They come off your Mac, and download again when you open them. Torbin checks each one has finished uploading first
+* It should work with Google Drive, OneDrive and Dropbox too, but I haven't been able to try those yet. If yours doesn't, let me know
+* What's big starts with a choice of places, and your cloud drives are there too
+* Folders and files in What's big have a new look. A bar shows where the space went, and you can click any part of it
+* Files can show just one sort, such as video or disk images
+* History goes day by day, and you can click anything in it to see what was moved
+
+**If you have an earlier version,** you don't need to download anything. Torbin gets this version ready and asks you to restart. To get it straight away, go to Settings, then About, and choose Check for updates.
+
+**To install it for the first time,** you need a Mac with macOS 14 or later, on Apple silicon or Intel.
+
+1. Open **Torbin.dmg** and drag Torbin into Applications.
+2. Open Torbin. It isn't notarised yet, so macOS blocks it the first time. Choose **Done**.
+3. Go to System Settings, Privacy & Security, scroll down and choose **Open Anyway**.
+
+**Please report** anything that goes wrong [here](https://github.com/EbonLabs/torbin/issues).
+]]></description>
+            <enclosure url="https://github.com/EbonLabs/torbin/releases/download/v0.8-beta/Torbin.dmg" length="11435883" type="application/octet-stream" sparkle:edSignature="cMgow/jMVQci06ra5K26DxeU96PKPlzNsVeEL1BlaDk7Dh/jt33odYiRJKvBrup9idDZF5+u06UY9RxsYUk1Ag=="/>
+        </item>
+        <item>
             <title>0.7</title>
             <pubDate>Wed, 30 Dec 2026 14:59:53 +0000</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -62,38 +91,9 @@ Full access is still up to you, and Torbin works without it.
 ]]></description>
             <enclosure url="https://github.com/EbonLabs/torbin/releases/download/v0.6-beta/Torbin.dmg" length="10542297" type="application/octet-stream" sparkle:edSignature="Pn5uk6zMtoQg0/ixBKIwGRo5FKhVJrmAzwaqjc+NX8z8qmvy3MFP60uRd1lyMunUEjw1SFNFYk3DnQHfpRu9Bw=="/>
         </item>
-        <item>
-            <title>0.5</title>
-            <pubDate>Wed, 30 Dec 2026 11:18:47 +0000</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>5</sparkle:version>
-            <sparkle:shortVersionString>0.5</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[Torbin can find big files your Mac will make again.
-
-* See what would come back by itself, such as Xcode's build files and Homebrew's downloads
-* Each one says what happens if it goes, such as a slower next build
-* Clear big caches from apps you still have
-
-It's on a new page called Regrows. Nothing is ticked for you, and an app has to be closed before its files go. You can put things back until your Mac makes new ones. Some caches can hold your own work, so Torbin leaves those out.
-
-The menu bar window has History in it now, and Leftovers scrolls properly when you open something low in the list.
-
-**If you have an earlier version,** you don't need to download anything. Torbin gets this version ready and asks you to restart. To get it straight away, go to Settings, then About, and choose Check for updates.
-
-**To install it for the first time,** you need a Mac with macOS 14 or later, on Apple silicon or Intel.
-
-1. Open **Torbin.dmg** and drag Torbin into Applications.
-2. Open Torbin. It isn't notarised yet, so macOS blocks it the first time. Choose **Done**.
-3. Go to System Settings, Privacy & Security, scroll down and choose **Open Anyway**.
-
-**Please report** anything that goes wrong [here](https://github.com/EbonLabs/torbin/issues).
-]]></description>
-            <enclosure url="https://github.com/EbonLabs/torbin/releases/download/v0.5-beta/Torbin.dmg" length="10455647" type="application/octet-stream" sparkle:edSignature="sYPgZL6b2kQBM6hNeYzsaRRDIe9X8ryGIBVsLoZlCAdD15InxukgfeWf3GLJ4Iapu5Mn8DgGLf0Ez6lTGZSNCQ=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: 5LAL86Jar3YJrpAfpJNJ1qGC3tcYMeh+ZN/PaVFSMBUVrgqx8bWNcrl7odYRhOc2yPkQyIDAfXn0ZGd64VNhBQ==
-length: 6512
+edSignature: rdsYQmUblb801DUxxSDf0fwYHCJLgQq/YJ1Rts9f7qHzfXf3qFyejqbxb2LVyYs7pxoPf/bk9XWyl9UJpOL8AA==
+length: 6855
 -->
