@@ -20,6 +20,18 @@ It's from [Ebon Labs](https://ebonlabs.github.io/), and it's part of the same fa
 <p>Your biggest folders, going round a black hole. Their moons are the biggest things inside, so you can see what's filling them up.</p>
 </td>
 <td width="50%" valign="top">
+<picture><source media="(prefers-color-scheme: light)" srcset="images/rest-light.jpg"><img src="images/rest.jpg" width="100%" alt="Torbin showing what the whole disk is used for, with your files, apps, the Library, macOS and what it isn't sure about going round a black hole"></picture>
+<h4>🌍 Find out where the rest went</h4>
+<p>What your whole disk is used for, macOS and all. If Torbin can't tell what something is, it says so.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<picture><source media="(prefers-color-scheme: light)" srcset="images/forgotten-light.jpg"><img src="images/forgotten.jpg" width="100%" alt="Torbin's list of big files that haven't been opened in a year, biggest first"></picture>
+<h4>🕸️ Spot what you've forgotten</h4>
+<p>Big files you haven't opened in a year, or two, or three. You decide if they've had their time.</p>
+</td>
+<td width="50%" valign="top">
 <picture><source media="(prefers-color-scheme: light)" srcset="images/duplicates-light.jpg"><img src="images/duplicates.jpg" width="100%" alt="Torbin's list of files with copies, with one opened up to show where its copies are and which one stays"></picture>
 <h4>👯 Find duplicates</h4>
 <p>The same file, saved more than once. One copy always stays, and Torbin checks it's still there before the others go.</p>
@@ -57,6 +69,8 @@ It's from [Ebon Labs](https://ebonlabs.github.io/), and it's part of the same fa
 <p>Torbin only goes online for its own updates. It collects nothing.</p>
 </td>
 <td width="50%" valign="top">
+<h4>⏱️ Pick up where you left off</h4>
+<p>Torbin remembers what it found and only checks what's changed. The list is locked, and stays on your Mac.</p>
 <h4>🎨 Make it yours</h4>
 <p>Six colours, light or dark, and your free space up by the clock. You can turn that off.</p>
 </td>
@@ -65,7 +79,7 @@ It's from [Ebon Labs](https://ebonlabs.github.io/), and it's part of the same fa
 
 ### 🔭 What's next
 
-Everything I'd planned for Torbin is in now, so next comes fixing and polishing. Something missing? [Tell me](https://github.com/EbonLabs/torbin/issues).
+Next, Torbin will show you what opens by itself when you log in, and which files can live in iCloud only. After that, it'll find photos that are nearly the same. Something missing? [Tell me](https://github.com/EbonLabs/torbin/issues).
 
 ### 🙅 What it won't do
 

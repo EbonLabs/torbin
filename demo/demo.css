@@ -51,6 +51,12 @@ ol{margin:0;padding:0;list-style:none;display:grid;gap:10px}ol li{display:flex;g
 .own .oo{flex:none;flex-wrap:nowrap}
 .all{justify-self:start;margin-top:9px}.roll .slab.hint{display:flex;flex-direction:row;border:0;margin-top:12px}
 .cps{padding:0 10px 12px}.cp{display:flex;align-items:center;gap:12px;min-height:46px;padding:0 8px;font-size:12.5px}.cp .n small{font-size:11.5px}.cp .n,.cp .n small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.last{opacity:.35}
+/* Look again, with a small planet going round while it does */
+.rn{position:relative;color:var(--ink);flex:none}.rn svg{grid-area:1/1;width:16px;height:16px;transition:opacity .25s,transform .25s}.rn svg+svg{opacity:0;transform:scale(.4);color:var(--br);stroke-width:3}.rn i{position:absolute;inset:2px;border-radius:50%;opacity:0;transition:opacity .25s;background:radial-gradient(circle at 50% 50%,#000 0 5px,var(--br) 5.3px 6.200px,transparent 7px)}
+.rn i::before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(transparent 25%,color-mix(in srgb,var(--br) 25%,transparent) 60%,var(--br) 100%);mask:radial-gradient(circle,transparent 12.800px,#000 13px 14.800px,transparent 15px)}.rn i::after{content:"";position:absolute;left:12px;top:-2px;width:6px;height:6px;border-radius:50%;background:var(--br);box-shadow:0 0 6px var(--br)}
+.rn.on{cursor:default}.rn.on svg{opacity:0;transform:scale(.3) rotate(180deg)}.rn.on i{opacity:1;animation:rn 1.150s linear infinite}.rn.ok svg{opacity:0}.rn.ok svg+svg{opacity:1;transform:none}@keyframes rn{to{transform:rotate(360deg)}}@media(prefers-reduced-motion:reduce){.rn.on i{animation:none}}
+.hello .link{margin-top:14px;font-size:13px}.num button{text-align:center;border-radius:20px;padding:4px 8px;pointer-events:auto}.num button span{display:block}.wr{white-space:normal}.hot{background:color-mix(in srgb,var(--br) 12%,transparent)}
+.ages{position:absolute;left:24px;right:24px;top:76px;display:flex;align-items:center;gap:8px}.ages.low{top:104px}.ages small{margin-left:auto}.wide.aged{top:116px;max-height:556px}.wide.low.aged{top:144px;max-height:528px}
 /* Phones */
 @media(max-width:719.9px){
 #w,.w{width:100%;height:760px}.dots{display:none}.top,.at-side .top{left:14px;right:14px;top:12px;height:auto;flex-wrap:wrap;gap:10px}.tt{min-width:0}.tt h1{font-size:18px}.brand .bdg{height:33px}.seg{order:3}.seg button{padding:0 10px}.at-side .seg{margin-top:-2px}.bk{left:8px;top:58px}.top:has(.seg) small,.at-side .pl small,.starts+small{display:none}.tt h1{white-space:nowrap}.top .seg svg{display:none}.top .seg button{padding:0 11px}
@@ -60,4 +66,6 @@ ol{margin:0;padding:0;list-style:none;display:grid;gap:10px}ol li{display:flex;g
 .wide,.wide.low{left:12px;right:12px;top:104px;max-height:528px}.wide .bar{display:none}.wide .r{padding:10px 12px;gap:10px}.wide .sz{width:auto}
 .mid{width:calc(100% - 28px);top:322px}.mid h1{font-size:25px}.mid p{font-size:14.5px}.starts{flex-direction:column;width:100%;gap:9px}.start{width:100%;height:58px}
 .dock{left:10px;right:10px;bottom:8px;gap:0;justify-content:space-between}.dock div{padding:3px}.dock button{height:40px;min-width:38px}.dock .on,.dock .on:hover{padding:0}.dock button span,.dock button:not(.on) span{display:none}.cor{left:16px;right:16px;bottom:62px;width:auto;height:54px}
-.sets{left:12px;right:12px;top:100px;bottom:124px}.two,.ab{grid-template-columns:1fr}.ths{grid-template-columns:repeat(3,1fr)}.thh{flex-wrap:wrap;gap:10px}.sets .r{flex-wrap:wrap}.sets .n{flex:1 1 60%}.pop{width:calc(100% - 24px);padding:20px}}
+.sets{left:12px;right:12px;top:100px;bottom:124px}.two,.ab{grid-template-columns:1fr}.ths{grid-template-columns:repeat(3,1fr)}.thh{flex-wrap:wrap;gap:10px}.sets .r{flex-wrap:wrap}.sets .n{flex:1 1 60%}.pop{width:calc(100% - 24px);padding:20px}
+.ages,.ages.low{left:12px;right:12px;top:100px;overflow-x:auto;white-space:nowrap;scrollbar-width:none}.ages .chip{flex:none;padding:0 11px}.ages small{display:none}.wide.aged,.wide.low.aged{top:140px;max-height:492px}.hello .link{margin-top:8px}
+.top:has(.seg) .rn{position:absolute;right:0;top:42px}}
