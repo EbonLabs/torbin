@@ -8,7 +8,7 @@ Torbin is an honest cleaner for your Mac. It shows you where your space went, he
 
 It's from [Ebon Labs](https://ebonlabs.github.io/), and it's part of the same family as [Nightboot](https://github.com/EbonLabs/nightboot) and [Kerric](https://github.com/EbonLabs/kerric).
 
-<picture><source media="(prefers-color-scheme: light)" srcset="images/home-light.jpg"><img src="images/home.jpg" width="100%" alt="Torbin's first page. It asks where all your space went, with a black hole showing how much is free, and What's big, Duplicates, Apps and Tidy going round it"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="images/home-light.jpg"><img src="images/home.jpg" width="100%" alt="Torbin's first page. It asks where all your space went, with a black hole showing how much is free, and What's big, Duplicates, Regrows, Apps and Tidy going round it"></picture>
 
 ### 🧰 What it does
 
@@ -27,6 +27,18 @@ It's from [Ebon Labs](https://ebonlabs.github.io/), and it's part of the same fa
 </tr>
 <tr>
 <td width="50%" valign="top">
+<picture><source media="(prefers-color-scheme: light)" srcset="images/regrows-light.jpg"><img src="images/regrows.jpg" width="100%" alt="Torbin's list of big files the Mac will make again, with one opened up to say what happens if it goes"></picture>
+<h4>🌱 Clear what regrows</h4>
+<p>Big files your Mac makes again when it needs them, such as what Xcode leaves about. Each one says what happens if it goes.</p>
+</td>
+<td width="50%" valign="top">
+<picture><source media="(prefers-color-scheme: light)" srcset="images/tidy-light.jpg"><img src="images/tidy.jpg" width="100%" alt="Torbin's plan for tidying a Downloads folder, with the new folders going round a black hole"></picture>
+<h4>🧹 Tidy a folder</h4>
+<p>Screenshots, documents, pictures and the rest, each in a folder of their own. You see the plan first, and when it gets messy again you can add to the last one.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <picture><source media="(prefers-color-scheme: light)" srcset="images/leftovers-light.jpg"><img src="images/leftovers.jpg" width="100%" alt="Torbin showing what deleted apps left behind, and a separate list of things it isn't sure about"></picture>
 <h4>📦 Find leftovers</h4>
 <p>What deleted apps left behind. If Torbin isn't sure about something, it says so.</p>
@@ -39,15 +51,12 @@ It's from [Ebon Labs](https://ebonlabs.github.io/), and it's part of the same fa
 </tr>
 <tr>
 <td width="50%" valign="top">
-<picture><source media="(prefers-color-scheme: light)" srcset="images/tidy-light.jpg"><img src="images/tidy.jpg" width="100%" alt="Torbin's plan for tidying a Downloads folder, with the new folders going round a black hole"></picture>
-<h4>🧹 Tidy a folder</h4>
-<p>Screenshots, documents, pictures and the rest, each in a folder of their own. You see the plan first, and when it gets messy again you can add to the last one.</p>
-</td>
-<td width="50%" valign="top">
 <h4>↩️ Change your mind</h4>
 <p>Things go to the Trash, never straight out. History remembers, so you can put them back until you empty it.</p>
 <h4>🔒 Keep it to yourself</h4>
 <p>Torbin only goes online for its own updates. It collects nothing.</p>
+</td>
+<td width="50%" valign="top">
 <h4>🎨 Make it yours</h4>
 <p>Six colours, light or dark, and your free space up by the clock. You can turn that off.</p>
 </td>
@@ -56,9 +65,8 @@ It's from [Ebon Labs](https://ebonlabs.github.io/), and it's part of the same fa
 
 ### 🔭 Planned for the future
 
-These are still to come. Plans can change, but this is where it's heading.
+Still to come. Plans can change, but this is where it's heading.
 
-- **Things that come back.** Big files your Mac makes again when it needs them, such as what Xcode leaves about.
 - **A map of your disk.** Everything in one picture. The bigger the box, the more space it takes.
 
 ### 🙅 What it won't do
