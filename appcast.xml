@@ -7,6 +7,33 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Torbin</title>
         <sparkle:bundleIdentifier>com.ebonlabs.torbin</sparkle:bundleIdentifier>
         <item>
+            <title>0.4</title>
+            <pubDate>Wed, 30 Dec 2026 10:10:33 +0000</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>0.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Torbin can find duplicates now.
+
+* See files you have more than one of, and how much space the extra copies take
+* One copy always stays, and Torbin checks it's still there before binning the others
+* Files only count as the same if everything inside them matches, whatever they're called
+
+Duplicates has its own page, and it's in the menu bar window too. Files under 1 MB are skipped, and so are your Library, apps, photo and music libraries, and code projects. Copies that share their space are listed separately, as binning those frees up almost nothing.
+
+**If you have an earlier version,** you don't need to download anything. Torbin gets this version ready and asks you to restart. To get it straight away, go to Settings, then About, and choose Check for updates.
+
+**To install it for the first time,** you need a Mac with macOS 14 or later, on Apple silicon or Intel.
+
+1. Open **Torbin.dmg** and drag Torbin into Applications.
+2. Open Torbin. It isn't notarised yet, so macOS blocks it the first time. Choose **Done**.
+3. Go to System Settings, Privacy & Security, scroll down and choose **Open Anyway**.
+
+**Please report** anything that goes wrong [here](https://github.com/EbonLabs/torbin/issues).
+]]></description>
+            <enclosure url="https://github.com/EbonLabs/torbin/releases/download/v0.4-beta/Torbin.dmg" length="10353134" type="application/octet-stream" sparkle:edSignature="p+Wb5NMSVOK2nktoTpkNCfM9+u9pJovMt8+N6xW31JQsEmEk4+z8roypzTtoSJhy5aSRrjG4iOkq+ft5tNQqDA=="/>
+        </item>
+        <item>
             <title>0.3</title>
             <pubDate>Mon, 28 Dec 2026 16:46:01 +0000</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -60,26 +87,9 @@ There are plenty of smaller fixes too, such as Torbin saying so when you stop so
 ]]></description>
             <enclosure url="https://github.com/EbonLabs/torbin/releases/download/v0.2-beta/Torbin.dmg" length="9947582" type="application/octet-stream" sparkle:edSignature="4xc18P6/rK+e9+dRf17X8rMApm73JXCAlFD7MvrpNUWRb70jOgfhIziPPrZPvqvt50Dw50NkYC2N+P8B/5aaAw=="/>
         </item>
-        <item>
-            <title>0.1</title>
-            <pubDate>Mon, 28 Dec 2026 15:13:30 +0000</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>1</sparkle:version>
-            <sparkle:shortVersionString>0.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[The first beta of Torbin, an honest cleaner for your Mac.
-
-* See what's taking up space, biggest first
-* Find what deleted apps left behind
-* Tidy a messy folder, and undo it if you don't like it
-
-Torbin never ticks anything for you and never empties the Trash. What it moves can be put back.
-]]></description>
-            <enclosure url="https://github.com/EbonLabs/torbin/releases/download/v0.1-beta/Torbin.dmg" length="9903808" type="application/octet-stream" sparkle:edSignature="nwxt1wa1xKdHIsrfh1pwqQUMgB9Py/eLdt1+v2N8lg5YGQfeVp1+UflM+Dve39Gvvs97bFNXb603ljWm5Z7IBg=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: QNnW0GHQTI33g58+RrOyOeSu1aARfex2fum8NhnSTexOqE+goiwkX3PG85VZJQxOLGLSr7LUrZw32zY3RMJpAQ==
-length: 5256
+edSignature: lkx+ClYm6TmWqd96kimL3rtq45JEENW0UmqPh+BBUC+A7AqvYxxAMqK8U5QWwfnq41rFexO7uOE1aPqTWTVLCQ==
+length: 6172
 -->
