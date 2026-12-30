@@ -8,7 +8,7 @@ Torbin is an honest cleaner for your Mac. It shows you where your space went, he
 
 It's from [Ebon Labs](https://ebonlabs.github.io/), and it's part of the same family as [Nightboot](https://github.com/EbonLabs/nightboot) and [Kerric](https://github.com/EbonLabs/kerric).
 
-<picture><source media="(prefers-color-scheme: light)" srcset="images/home-light.jpg"><img src="images/home.jpg" width="100%" alt="Torbin's first page. It asks where all your space went, with a black hole showing how much is free, and What's big, Apps and Tidy going round it"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="images/home-light.jpg"><img src="images/home.jpg" width="100%" alt="Torbin's first page. It asks where all your space went, with a black hole showing how much is free, and What's big, Duplicates, Apps and Tidy going round it"></picture>
 
 ### 🧰 What it does
 
@@ -20,9 +20,9 @@ It's from [Ebon Labs](https://ebonlabs.github.io/), and it's part of the same fa
 <p>Your biggest folders and files, biggest first. Then you decide what goes.</p>
 </td>
 <td width="50%" valign="top">
-<picture><source media="(prefers-color-scheme: light)" srcset="images/tidy-light.jpg"><img src="images/tidy.jpg" width="100%" alt="Torbin's plan for tidying a Downloads folder, with the new folders going round a black hole"></picture>
-<h4>🧹 Tidy a folder</h4>
-<p>Screenshots, documents, pictures and the rest, each in a folder of their own. You see the plan first, and when it gets messy again you can add to the last one.</p>
+<picture><source media="(prefers-color-scheme: light)" srcset="images/duplicates-light.jpg"><img src="images/duplicates.jpg" width="100%" alt="Torbin's list of files with copies, with one opened up to show where its copies are and which one stays"></picture>
+<h4>👯 Find duplicates</h4>
+<p>The same file, saved more than once. One copy always stays, and Torbin checks it's still there before the others go.</p>
 </td>
 </tr>
 <tr>
@@ -39,12 +39,15 @@ It's from [Ebon Labs](https://ebonlabs.github.io/), and it's part of the same fa
 </tr>
 <tr>
 <td width="50%" valign="top">
+<picture><source media="(prefers-color-scheme: light)" srcset="images/tidy-light.jpg"><img src="images/tidy.jpg" width="100%" alt="Torbin's plan for tidying a Downloads folder, with the new folders going round a black hole"></picture>
+<h4>🧹 Tidy a folder</h4>
+<p>Screenshots, documents, pictures and the rest, each in a folder of their own. You see the plan first, and when it gets messy again you can add to the last one.</p>
+</td>
+<td width="50%" valign="top">
 <h4>↩️ Change your mind</h4>
 <p>Things go to the Trash, never straight out. History remembers, so you can put them back until you empty it.</p>
 <h4>🔒 Keep it to yourself</h4>
 <p>Torbin only goes online for its own updates. It collects nothing.</p>
-</td>
-<td width="50%" valign="top">
 <h4>🎨 Make it yours</h4>
 <p>Six colours, light or dark, and your free space up by the clock. You can turn that off.</p>
 </td>
@@ -55,7 +58,6 @@ It's from [Ebon Labs](https://ebonlabs.github.io/), and it's part of the same fa
 
 These are still to come. Plans can change, but this is where it's heading.
 
-- **Find duplicates.** The same file, saved more than once. It always leaves you one.
 - **Things that come back.** Big files your Mac makes again when it needs them, such as what Xcode leaves about.
 - **A map of your disk.** Everything in one picture. The bigger the box, the more space it takes.
 
