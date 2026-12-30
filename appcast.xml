@@ -7,6 +7,35 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Torbin</title>
         <sparkle:bundleIdentifier>com.ebonlabs.torbin</sparkle:bundleIdentifier>
         <item>
+            <title>0.5</title>
+            <pubDate>Wed, 30 Dec 2026 11:18:47 +0000</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>0.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Torbin can find big files your Mac will make again.
+
+* See what would come back by itself, such as Xcode's build files and Homebrew's downloads
+* Each one says what happens if it goes, such as a slower next build
+* Clear big caches from apps you still have
+
+It's on a new page called Regrows. Nothing is ticked for you, and an app has to be closed before its files go. You can put things back until your Mac makes new ones. Some caches can hold your own work, so Torbin leaves those out.
+
+The menu bar window has History in it now, and Leftovers scrolls properly when you open something low in the list.
+
+**If you have an earlier version,** you don't need to download anything. Torbin gets this version ready and asks you to restart. To get it straight away, go to Settings, then About, and choose Check for updates.
+
+**To install it for the first time,** you need a Mac with macOS 14 or later, on Apple silicon or Intel.
+
+1. Open **Torbin.dmg** and drag Torbin into Applications.
+2. Open Torbin. It isn't notarised yet, so macOS blocks it the first time. Choose **Done**.
+3. Go to System Settings, Privacy & Security, scroll down and choose **Open Anyway**.
+
+**Please report** anything that goes wrong [here](https://github.com/EbonLabs/torbin/issues).
+]]></description>
+            <enclosure url="https://github.com/EbonLabs/torbin/releases/download/v0.5-beta/Torbin.dmg" length="10455647" type="application/octet-stream" sparkle:edSignature="sYPgZL6b2kQBM6hNeYzsaRRDIe9X8ryGIBVsLoZlCAdD15InxukgfeWf3GLJ4Iapu5Mn8DgGLf0Ez6lTGZSNCQ=="/>
+        </item>
+        <item>
             <title>0.4</title>
             <pubDate>Wed, 30 Dec 2026 10:10:33 +0000</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -60,36 +89,9 @@ Uninstall is on the new Apps page, next to Leftovers. You can sort by size, or b
 ]]></description>
             <enclosure url="https://github.com/EbonLabs/torbin/releases/download/v0.3-beta/Torbin.dmg" length="10163932" type="application/octet-stream" sparkle:edSignature="bbt7Cn+CV0qVsgQVzRKZq+wpeczCKydKQgAD1gIL3ZAXLp8QSpT5vV3wmwcfKe6NK1MQNnhH0JzHzH73f3mMAQ=="/>
         </item>
-        <item>
-            <title>0.2</title>
-            <pubDate>Mon, 28 Dec 2026 15:38:52 +0000</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>2</sparkle:version>
-            <sparkle:shortVersionString>0.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[Bug fixes, mostly for putting things back.
-
-* Putting things back works on USB sticks and other drives, even if they were unplugged for a while
-* Undo leaves alone anything you've moved somewhere else since
-* Full Disk Access has clearer steps with pictures, which stay up while you follow them, and its button opens the right page
-
-There are plenty of smaller fixes too, such as Torbin saying so when you stop something halfway.
-
-**If you have an earlier version,** you don't need to download anything. Torbin gets this version ready and asks you to restart. To get it straight away, go to Settings, then About, and choose Check for updates.
-
-**To install it for the first time,** you need a Mac with macOS 14 or later, on Apple silicon or Intel.
-
-1. Open **Torbin.dmg** and drag Torbin into Applications.
-2. Open Torbin. It isn't notarised yet, so macOS blocks it the first time. Choose **Done**.
-3. Go to System Settings, Privacy & Security, scroll down and choose **Open Anyway**.
-
-**Please report** anything that goes wrong [here](https://github.com/EbonLabs/torbin/issues).
-]]></description>
-            <enclosure url="https://github.com/EbonLabs/torbin/releases/download/v0.2-beta/Torbin.dmg" length="9947582" type="application/octet-stream" sparkle:edSignature="4xc18P6/rK+e9+dRf17X8rMApm73JXCAlFD7MvrpNUWRb70jOgfhIziPPrZPvqvt50Dw50NkYC2N+P8B/5aaAw=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: lkx+ClYm6TmWqd96kimL3rtq45JEENW0UmqPh+BBUC+A7AqvYxxAMqK8U5QWwfnq41rFexO7uOE1aPqTWTVLCQ==
-length: 6172
+edSignature: RtPloho06FihMg7DhlAfTZKWT85KOiuz7TNAs7UQRx642qE6CHboGR2wrG7ONSSNufnEAz9xx6+6xHiU88VGBA==
+length: 6347
 -->
