@@ -1,0 +1,95 @@
+@font-face { font-family: Saira; src: url(../fonts/Saira.ttf); font-weight: 100 900; font-display: swap }
+* { box-sizing: border-box; margin: 0 }
+[hidden] { display: none !important }
+html { scroll-padding-top: 84px }
+body { background: var(--bg); color: var(--text); font: 15.5px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif }
+h1, h2, h3, .button { font-family: Saira, sans-serif; line-height: 1.2; text-wrap: balance }
+a { color: var(--link) } :focus-visible { outline: 3px solid var(--link); outline-offset: 2px }
+.icon { width: 20px; height: 20px; flex: none; fill: none; stroke: var(--icon); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round }
+.skip { position: absolute; left: -999px } .skip:focus { left: 12px; top: 12px; z-index: 9; background: var(--bg); padding: 8px 14px }
+
+header { position: sticky; top: 0; z-index: 5; background: var(--bar); backdrop-filter: blur(14px); border-bottom: 1px solid var(--faint) }
+header > div { display: flex; align-items: center; gap: 16px; width: min(1080px, 100% - 40px); height: 62px; margin: auto }
+.home { color: var(--mid); text-decoration: none; font-weight: 600; padding-left: 16px; border-left: 1px solid var(--line) } .home:hover { color: var(--strong) }
+.button { background: var(--accent); color: var(--on); text-decoration: none; font-weight: 600; font-size: 14px; padding: 9px 18px; border-radius: 99px; white-space: nowrap } .button:hover { background: var(--press) }
+.search { position: relative; flex: 0 1 330px; margin-left: auto } .search > .icon { position: absolute; left: 13px; top: 10px; width: 17px; stroke: var(--dim) }
+input { width: 100%; font: inherit; font-size: 15px; color: inherit; background: var(--card); border: 1px solid var(--line); border-radius: 99px; padding: 6px 16px } .search input { padding-left: 38px } input::placeholder { color: var(--dim) }
+.hits { position: absolute; right: 0; top: calc(100% + 8px); width: min(460px, 100vw - 40px); max-height: min(480px, 100vh - 90px); overflow: auto; background: var(--pop); border: 1px solid var(--edge); border-radius: 16px; padding: 6px; box-shadow: 0 18px 50px var(--shadow) }
+.hits a { display: block; padding: 10px 14px; border-radius: 11px; color: inherit; text-decoration: none; line-height: 1.45 } .hits a:hover, .hits a:focus-visible { background: var(--hit) }
+.hits small { color: var(--dim); margin-left: 8px; display: inline-block } .hits span { display: block; color: var(--mid); font-size: 14px } .hits p { padding: 12px 14px; color: var(--mid) }
+
+main { min-width: 0 } h1 { font-size: 30px; font-weight: 650 } .lead { color: var(--mid); font-size: 17px; margin-top: 6px }
+.front { width: min(1080px, 100% - 40px); margin: 12px auto 0 } .front h2 { font-size: 19px; font-weight: 600; margin: 34px 0 12px }
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px }
+.cards a, .next a { color: inherit; text-decoration: none; background: var(--card); border: 1px solid var(--line); border-radius: 16px } .cards a:hover, .next a:hover { border-color: var(--press); background: var(--lift) }
+.cards a { padding: 18px 20px; display: flex; flex-direction: column } .cards .icon { width: 38px; height: 38px; padding: 9px; background: var(--tint); border-radius: 11px; margin-bottom: 12px } .cards span { color: var(--mid); font-size: 14.5px }
+
+.with-side { width: min(1080px, 100% - 40px); margin: 36px auto 0; display: grid; grid-template-columns: 232px minmax(0, 700px); gap: 52px }
+.side > div { position: sticky; top: 90px; max-height: calc(100vh - 110px); overflow: auto; padding-bottom: 12px }
+.side h2 { font-size: 13px; font-weight: 600; color: var(--dim); margin: 20px 0 6px 12px } .side div h2:first-child { margin-top: 0 }
+.side a { display: flex; align-items: center; gap: 10px; padding: 6px 12px; border-radius: 10px; color: var(--soft); text-decoration: none; font-size: 14px; line-height: 1.4 } .side a .icon { width: 16px; height: 16px }
+.side a:hover { background: var(--hit); color: var(--strong) } .side a[aria-current] { background: var(--accent); color: var(--on); font-weight: 600 } .side a[aria-current] .icon { stroke: var(--on) }
+.side button { display: flex; align-items: center; gap: 10px; width: 100%; font: inherit; font-weight: 600; color: inherit; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px }
+
+.jump { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0 28px } .jump a { font-size: 13.5px; line-height: 1.4; padding: 5px 13px; border: 1px solid var(--line); border-radius: 99px; color: var(--soft); text-decoration: none } .jump a:hover { border-color: var(--press); color: var(--strong) }
+main > h2 { font-size: 21px; font-weight: 600; margin: 38px 0 10px } .with-side main > p, .with-side main > ol, .with-side main > aside, .with-side main > dl { margin-top: 18px } .with-side main > h2 + * { margin-top: 0 } .with-side main > .lead { margin-top: 6px }
+main p, main li, dd { color: var(--soft) } main b { color: var(--strong); font-weight: 600 }
+ol { list-style: none; padding: 0; counter-reset: n } ol li { counter-increment: n; position: relative; padding: 3px 0 18px 48px } ol li:last-child { padding-bottom: 0 }
+ol li::before { content: counter(n); position: absolute; left: 0; top: 0; width: 31px; height: 31px; border-radius: 50%; background: var(--accent); color: var(--on); font-weight: 600; font-size: 14px; display: grid; place-items: center }
+ol li:not(:last-child)::after { content: ""; position: absolute; left: 14.5px; top: 31px; bottom: 0; width: 2px; background: var(--rail) }
+aside { display: flex; gap: 12px; background: var(--warnbg); border: 1px solid var(--warnline); border-radius: 14px; padding: 14px 16px } aside .icon { stroke: var(--warn); margin-top: 3px }
+details { background: var(--card); border: 1px solid var(--line); border-radius: 14px; margin-top: 10px } .lead + details { margin-top: 24px } details[open] { border-color: var(--edge) }
+summary { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 13px 18px; cursor: pointer; list-style: none; border-radius: 14px } summary::-webkit-details-marker { display: none }
+summary h2 { font: 600 15.5px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif } summary .icon { width: 17px; stroke: var(--dim) } details[open] summary .icon { transform: rotate(180deg) } details p { padding: 0 18px 16px }
+dl { display: grid; gap: 8px } dl > div { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 13px 18px } dt { font-weight: 600 } code { font: 14px ui-monospace, Menlo, Consolas, monospace; color: var(--code); overflow-wrap: anywhere }
+
+.shot { display: block; width: 100%; height: auto; margin-top: 22px; border: 1px solid var(--line); border-radius: 14px }
+
+.keys h3 { font-size: 16px; font-weight: 600; margin: 22px 0 8px } .keys ul { list-style: none; padding: 0; border: 1px solid var(--line); border-radius: 14px; background: var(--card); overflow: hidden }
+.keys li { display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 12px 18px } .keys li + li { border-top: 1px solid var(--faint) } .keys li:target { background: var(--tint) } .keys p { font-size: 14.5px; line-height: 1.5 } .keys .quiet { color: var(--dim) }
+.caps { display: flex; align-items: center; justify-content: flex-end; flex-wrap: wrap; gap: 6px; flex: 0 0 236px } kbd { font: 600 13px/1 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; white-space: nowrap; background: var(--key); border: 1px solid var(--keyline); border-bottom-width: 3px; border-radius: 8px; padding: 8px 11px } .then { color: var(--dim); font-size: 13px }
+.after { border-top: 1px solid var(--faint); padding-top: 28px } .next { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px } .next a { display: flex; align-items: center; gap: 11px; padding: 13px 16px; font-size: 14.5px; line-height: 1.35 } .next .icon:last-child { margin-left: auto; width: 16px; stroke: var(--dim) }
+footer { width: min(1080px, 100% - 40px); margin: 64px auto 0; padding: 26px 0 40px; border-top: 1px solid var(--faint); display: flex; flex-wrap: wrap; align-items: center; gap: 12px 26px; font-size: 14px } footer .maker { margin-right: auto }
+
+/* The livelier parts */
+.top { position: relative; border-bottom: 1px solid var(--faint) } .top .in { position: relative; width: min(1080px, 100% - 40px); margin: auto; padding: 64px 0 60px } .top h1 { font-size: clamp(30px, 5vw, 46px) } .top .lead { max-width: 25em; margin-top: 10px }
+.top .art { position: absolute; right: max(-160px, calc(50% - 760px)); top: 50%; width: 900px; aspect-ratio: 16 / 10; transform: translateY(-46%); -webkit-mask: linear-gradient(90deg, #0000 8%, #000 45%); mask: linear-gradient(90deg, #0000 8%, #000 45%) }
+header .gap { margin-left: auto } .clip { position: absolute; inset: 0; overflow: hidden } .top .search { max-width: 440px; margin: 26px 0 0; z-index: 4 } .top .search input { height: 52px; font-size: 16.5px; padding-left: 48px; border-color: var(--edge) } .top .search input:hover { border-color: var(--accent) } .top .search > .icon { left: 18px; top: 16px; width: 20px } .top .hits { left: 0; right: auto }
+.title { position: relative; display: flex; align-items: center; gap: 20px; padding: 26px 28px; overflow: hidden; background: var(--card); border: 1px solid var(--line); border-radius: 22px } .title .art { position: absolute; inset: 0 0 0 auto; width: 300px; background-position: 88% 40%; background-size: 480px; -webkit-mask: linear-gradient(90deg, #0000, #000 60%); mask: linear-gradient(90deg, #0000, #000 60%) }
+.title > .icon { position: relative; width: 58px; height: 58px; padding: 14px; background: var(--accent); stroke: var(--on); border-radius: 17px } .title > div:last-child { position: relative; max-width: 350px }
+.cards a { transition: transform .22s cubic-bezier(.3, 1.6, .5, 1), border-color .2s, background .2s; position: relative; overflow: hidden } .cards a::before { content: ""; position: absolute; inset: 0; opacity: 0; transition: opacity .25s; background: radial-gradient(240px circle at var(--x, 50%) var(--y, 0%), var(--tint), #0000) } .cards a > * { position: relative }
+.cards a:hover, .cards a:focus-visible { transform: translateY(-4px) } .cards a:hover::before { opacity: 1 } .cards .icon { transition: transform .3s cubic-bezier(.3, 1.8, .5, 1), background .2s, stroke .2s } .cards a:hover .icon, .cards a:focus-visible .icon { transform: rotate(-8deg) scale(1.12); background: var(--accent); stroke: var(--on) }
+.next .icon:last-child { transition: transform .2s } .next a:hover .icon:last-child { transform: translateX(4px) }
+ol li .tick { position: absolute; left: 0; top: 0; z-index: 1; width: 31px; height: 31px; padding: 0; border: 0; border-radius: 50%; background: none; cursor: pointer } ol li .tick::after { content: ""; position: absolute; inset: -4px; border-radius: 50%; border: 2px solid var(--accent); opacity: 0; transform: scale(.8); transition: .2s } ol li .tick:hover::after { opacity: .6; transform: none }
+ol li.did::before { content: "\2713"; animation: pop .35s cubic-bezier(.3, 1.8, .5, 1) } ol li.did { color: var(--dim) } ol li { transition: color .2s }
+.done { display: flex; align-items: center; gap: 10px; margin-top: 16px; padding: 12px 18px; border-radius: 14px; background: var(--tint); color: var(--strong) !important; font-weight: 600; animation: pop .4s cubic-bezier(.3, 1.5, .5, 1) } .done button { margin-left: auto; font: inherit; font-weight: 500; font-size: 14px; color: var(--link); background: none; border: 0; cursor: pointer; text-decoration: underline }
+.spark { position: fixed; z-index: 20; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); pointer-events: none }
+@keyframes pop { from { transform: scale(.6) } }
+@media (prefers-reduced-motion: reduce) { *, ::before, ::after { transition: none !important; animation: none !important } }
+@media (max-width: 860px) { .title { margin-top: 4px } }
+@media (max-width: 620px) { .top .in { padding: 40px 0 38px } .top .art { opacity: .28; right: -330px } .title { padding: 20px; gap: 15px } .title > .icon { width: 46px; height: 46px; padding: 11px; border-radius: 14px } .title .art { opacity: .3 } .pick .looks { right: -46px } }
+
+@media (max-width: 860px) {
+    .cards { grid-template-columns: 1fr 1fr } .with-side { display: block; margin-top: 20px } .side { margin-bottom: 26px } .side > div { position: static; max-height: none; padding-top: 14px } .side button:not([hidden])[aria-expanded=false] + div { display: none }
+}
+@media (max-width: 620px) {
+    header > div { gap: 12px } .button, header .home { display: none } .search { flex: 1 } .logo .wordmark { width: 104px } input { font-size: 16px } .search input { padding-right: 6px } .hits { right: -50px }
+    .cards { grid-template-columns: 1fr; gap: 10px } .cards a { padding: 14px 16px; display: grid; grid-template-columns: 38px 1fr; column-gap: 14px } .cards .icon { grid-row: span 2; margin: 2px 0 0 } h1 { font-size: 26px }
+    .keys li { flex-direction: column; align-items: flex-start; gap: 10px } .caps { flex: none; justify-content: flex-start }
+}
+@media print { header, .side, .jump, .next, .after, footer { display: none } body, main * { background: none; color: #000 !important } }
+/* The first page */
+.chips { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 18px } .chip { display: flex; align-items: center; gap: 9px; font: inherit; font-weight: 550; font-size: 15px; line-height: 1.3; color: var(--text); text-align: left; background: var(--quiet); border: 1.5px solid #0000; border-radius: 99px; padding: 9px 17px; cursor: pointer; transition: transform .2s cubic-bezier(.3, 1.8, .5, 1), border-color .2s, background .2s } a.chip { text-decoration: none } .peek .shot.mid { width: 100%; object-position: 50% 26%; border-radius: 12px 12px 0 0; border-right: 1px solid var(--line) } .chip:hover { transform: translateY(-2px); border-color: var(--accent) } .chip:active { transform: scale(.96) } .chip[aria-pressed=true] { background: var(--accent); color: var(--on) }
+.route { position: relative; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 26px; padding-bottom: 30px } .route svg.way { position: absolute; left: 0; top: 0; width: 100%; height: 190px; overflow: visible; pointer-events: none } .way path { fill: none; stroke: var(--accent); stroke-width: 2.5; stroke-dasharray: 2 11; stroke-linecap: round; vector-effect: non-scaling-stroke; animation: flow 1.6s linear infinite } @keyframes flow { to { stroke-dashoffset: -13 } }
+.route a { position: relative; display: flex; flex-direction: column; align-items: center; text-align: center; color: inherit; text-decoration: none } .route a:nth-of-type(even) { padding-top: 52px } .route .ball { position: relative; width: 116px; height: 116px; border-radius: 50%; display: grid; place-items: center; margin-bottom: 14px; background: radial-gradient(circle at 32% 26%, color-mix(in srgb, var(--accent) 65%, #fff), var(--accent) 42%, color-mix(in srgb, var(--accent) 38%, #000)); box-shadow: 0 0 46px -8px var(--accent), inset -9px -11px 24px #0005; transition: transform .35s cubic-bezier(.3, 1.8, .5, 1) }
+.route .ball .icon { width: 46px; height: 46px; stroke: #fff; filter: drop-shadow(0 1px 5px #0008) } .route a:hover .ball { transform: scale(1.1) rotate(-5deg) } .route a.been .ball::after { content: "\2713"; position: absolute; right: 0; top: 0; width: 34px; height: 34px; display: grid; place-items: center; border-radius: 50%; font-weight: 700; background: var(--strong); color: var(--bg); border: 3px solid var(--bg) } .route b { font: 650 19px/1.2 Saira, sans-serif } .route span { color: var(--mid); font-size: 14.5px; line-height: 1.45; max-width: 15em; margin-top: 4px }
+.peek { padding-bottom: 0 !important } .peek span { margin-bottom: 18px } .peek .shot { width: calc(100% + 20px); max-width: none; height: 128px; margin: auto 0 -14px; object-fit: cover; object-position: left top; border-radius: 12px 0 0; border-right: 0; transition: transform .35s cubic-bezier(.2, .9, .3, 1) } .peek:hover .shot { transform: translateY(-12px) }
+@media (min-width: 861px) { .cards a:last-child:nth-child(3n + 1) { grid-column: 1 / -1 } .cards a.peek:last-child:nth-child(3n + 1) .shot { height: 190px } }
+@media (max-width: 860px) { .route { grid-template-columns: 1fr 1fr; gap: 30px 14px } .route svg.way { display: none } .route a:nth-of-type(even) { padding-top: 0 } }
+@media (max-width: 620px) { .route .ball { width: 92px; height: 92px } .peek .shot { display: none } .peek { padding-bottom: 14px !important } .peek span { margin-bottom: 0 } .front .cards a.peek { display: grid } }
+@media (prefers-reduced-motion: reduce) { .route * { animation: none !important } }
+/* What Kerric's and Torbin's guides have, and Nightboot's doesn't */
+.route.three { grid-template-columns: repeat(3, 1fr) } .chip.all { background: var(--accent); color: var(--on) } .logo { color: var(--strong) } footer .maker { color: inherit } .cards a:last-child:nth-child(3n + 1) { grid-column: auto } @media (min-width: 621px) { .cards { grid-template-columns: 1fr 1fr } } .cards .shot { height: 150px }
+@media (max-width: 860px) { .route.three { grid-template-columns: 1fr } }
+/* Torbin's own: a last card with nothing beside it takes the whole row */
+@media (min-width: 621px) { .cards a:last-child:nth-child(odd) { grid-column: 1 / -1 } .cards a.peek:last-child:nth-child(odd) .shot { height: 190px } }

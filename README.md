@@ -115,6 +115,8 @@ Yes! **[Download Torbin for Mac](https://github.com/EbonLabs/torbin/releases/lat
 
 After that Torbin keeps itself up to date. It's a beta, so have a backup of anything you'd hate to lose. If something breaks or looks odd, [let me know](https://github.com/EbonLabs/torbin/issues).
 
+Not sure where to start, or stuck on something? [Read the guide](https://ebonlabs.github.io/torbin/guide/).
+
 Got a USB drive too? [Nightboot](https://ebonlabs.github.io/nightboot/) puts pretty much every operating system you might need on one USB drive, and it's out now in beta.
 
 ### ☕ What it costs
