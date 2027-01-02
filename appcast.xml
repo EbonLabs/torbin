@@ -7,6 +7,32 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Torbin</title>
         <sparkle:bundleIdentifier>com.ebonlabs.torbin</sparkle:bundleIdentifier>
         <item>
+            <title>0.10</title>
+            <pubDate>Sat, 02 Jan 2027 06:27:43 +0000</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>0.10</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[You can now make themes of your own.
+
+* Make a theme from one colour you like, or from a picture of yours. Torbin works out the rest, so the words stay easy to read
+* Save a theme as a file to share it, and open one somebody gave you. Torbin shows you what it looks like before adding it
+* Your themes show up in Nightboot and Kerric on the same Mac, and theirs show up here
+* The folder those themes are kept in is never listed as a leftover
+
+**If you have an earlier version,** you don't need to download anything. Torbin gets this version ready and asks you to restart. To get it straight away, go to Settings, then About, and choose Check for updates.
+
+**To install it for the first time,** you need a Mac with macOS 14 or later, on Apple silicon or Intel.
+
+1. Open **Torbin.dmg** and drag Torbin into Applications.
+2. Open Torbin. It isn't notarised yet, so macOS blocks it the first time. Choose **Done**.
+3. Go to System Settings, Privacy & Security, scroll down and choose **Open Anyway**.
+
+**Please report** anything that goes wrong [here](https://github.com/EbonLabs/torbin/issues).
+]]></description>
+            <enclosure url="https://github.com/EbonLabs/torbin/releases/download/v0.10-beta/Torbin.dmg" length="12950244" type="application/octet-stream" sparkle:edSignature="/pg8cPej+CAasBG9okoVgiJWc7VyB0b3ZrW3pzg0geB9s+CFgAjV59H6rHocUn0uuGT8bFooU7dG0QSFzXKqAQ=="/>
+        </item>
+        <item>
             <title>0.9</title>
             <pubDate>Wed, 30 Dec 2026 17:49:31 +0000</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -63,38 +89,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/EbonLabs/torbin/releases/download/v0.8-beta/Torbin.dmg" length="11435883" type="application/octet-stream" sparkle:edSignature="cMgow/jMVQci06ra5K26DxeU96PKPlzNsVeEL1BlaDk7Dh/jt33odYiRJKvBrup9idDZF5+u06UY9RxsYUk1Ag=="/>
         </item>
-        <item>
-            <title>0.7</title>
-            <pubDate>Wed, 30 Dec 2026 14:59:53 +0000</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>7</sparkle:version>
-            <sparkle:shortVersionString>0.7</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[Torbin can tell you where the rest of your disk went, and it remembers what it found last time.
-
-* Click the free space on Home to see what your whole disk is used for, macOS and all. If Torbin can't tell what something is, it says so
-* Files, in What's big, can show just the ones you haven't opened in a year, 2 years or 3
-* Pages open straight away with what they found last time, then check what's changed. You only wait the first time you look, and once after each update
-* What's big keeps itself up to date while you have it open
-* What Torbin remembers is locked and stays on your Mac. You can turn it off in Settings
-
-Fixed: "Last opened" could really be the day a file was changed. Now it only says when a file was opened if macOS made a note of it.
-
-**If you have an earlier version,** you don't need to download anything. Torbin gets this version ready and asks you to restart. To get it straight away, go to Settings, then About, and choose Check for updates.
-
-**To install it for the first time,** you need a Mac with macOS 14 or later, on Apple silicon or Intel.
-
-1. Open **Torbin.dmg** and drag Torbin into Applications.
-2. Open Torbin. It isn't notarised yet, so macOS blocks it the first time. Choose **Done**.
-3. Go to System Settings, Privacy & Security, scroll down and choose **Open Anyway**.
-
-**Please report** anything that goes wrong [here](https://github.com/EbonLabs/torbin/issues).
-]]></description>
-            <enclosure url="https://github.com/EbonLabs/torbin/releases/download/v0.7-beta/Torbin.dmg" length="10995368" type="application/octet-stream" sparkle:edSignature="wrzXZj0McJnUADGcby9dYaHQC/3bSBuVc+cMX06HvBdG8NECDNIz+DlsbgWFE4vMaIuv7rUXccQDaUA+MLzGDw=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: sq1z1qs5o0/dnZZ19onuJqIBcsEi4hI/y1lCkmyWHY1aMusadJHGtiZtISe5voluVaQ7ZXhVliH1mkDct2b7BA==
-length: 7034
+edSignature: n437nAnepmLTkw99JibSVd+AF/fJLxvux2Ic9rDQeLXpqrgz/hkPbAFRddCaTvbB7MTOId6K8oJnA2zq3QadAw==
+length: 6721
 -->
