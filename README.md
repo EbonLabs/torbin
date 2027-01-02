@@ -87,14 +87,14 @@ It's from [Ebon Labs](https://ebonlabs.com/), and it's part of the same family a
 <h4>⏱️ Pick up where you left off</h4>
 <p>Torbin remembers what it found and only checks what's changed. The list is locked, and stays on your Mac.</p>
 <h4>🎨 Make it yours</h4>
-<p>Six colours, light or dark, and your free space up by the clock. You can turn that off.</p>
+<p>Six themes, or make your own from a colour or a picture. Light or dark, with your free space up by the clock if you want it.</p>
 </td>
 </tr>
 </table>
 
 ### 🔭 What's next
 
-That's my list done for now, so next up is fixing whatever turns up. Something missing? [Tell me](https://github.com/EbonLabs/torbin/issues).
+Moving big things to another drive, and seeing what's grown since you last looked. Something missing? [Tell me](https://github.com/EbonLabs/torbin/issues).
 
 ### 🙅 What it won't do
 
