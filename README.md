@@ -1,12 +1,12 @@
-<p align="center"><a href="https://ebonlabs.github.io/torbin/"><img src="images/card.png" width="100%" alt="Torbin by Ebon Labs, out now in beta. Where did all your space go?"></a></p>
+<p align="center"><a href="https://ebonlabs.com/torbin/"><img src="images/card.png" width="100%" alt="Torbin by Ebon Labs, out now in beta. Where did all your space go?"></a></p>
 
-<p align="center"><a href="https://ebonlabs.github.io/torbin/"><b>Have a play with a pretend one</b></a>, right in your browser. It can't see your real files, so go wild.</p>
+<p align="center"><a href="https://ebonlabs.com/torbin/"><b>Have a play with a pretend one</b></a>, right in your browser. It can't see your real files, so go wild.</p>
 
 ### 👋 What is it?
 
 Torbin is an honest cleaner for your Mac. It shows you where your space went, helps you bin what you don't want, and sorts out that folder you've been ignoring.
 
-It's from [Ebon Labs](https://ebonlabs.github.io/), and it's part of the same family as [Nightboot](https://github.com/EbonLabs/nightboot) and [Kerric](https://github.com/EbonLabs/kerric).
+It's from [Ebon Labs](https://ebonlabs.com/), and it's part of the same family as [Nightboot](https://github.com/EbonLabs/nightboot) and [Kerric](https://github.com/EbonLabs/kerric).
 
 <picture><source media="(prefers-color-scheme: light)" srcset="images/home-light.jpg"><img src="images/home.jpg" width="100%" alt="Torbin's first page. It asks where all your space went, with a black hole showing how much is free, and What's big, Duplicates, Regrows, Apps and Tidy going round it"></picture>
 
@@ -115,9 +115,9 @@ Yes! **[Download Torbin for Mac](https://github.com/EbonLabs/torbin/releases/lat
 
 After that Torbin keeps itself up to date. It's a beta, so have a backup of anything you'd hate to lose. If something breaks or looks odd, [let me know](https://github.com/EbonLabs/torbin/issues).
 
-Not sure where to start, or stuck on something? [Read the guide](https://ebonlabs.github.io/torbin/guide/).
+Not sure where to start, or stuck on something? [Read the guide](https://ebonlabs.com/torbin/guide/).
 
-Got a USB drive too? [Nightboot](https://ebonlabs.github.io/nightboot/) puts pretty much every operating system you might need on one USB drive, and it's out now in beta.
+Got a USB drive too? [Nightboot](https://ebonlabs.com/nightboot/) puts pretty much every operating system you might need on one USB drive, and it's out now in beta.
 
 ### ☕ What it costs
 
